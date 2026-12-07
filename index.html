@@ -3,28 +3,120 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Coming Soon | Bargaon Institute of Technology (BIT)</title>
-  <meta name="description" content="Official website of Bargaon Institute of Technology (BIT), Sundargarh is currently undergoing scheduled upgrades. A brand new digital campus experience is launching in 3 months.">
-  <meta name="robots" content="noindex, follow">
-  
+  <title>Bargaon Institute of Technology (BIT) | Premier Engineering Diploma College in Sundargarh, Odisha</title>
+  <meta name="description" content="Bargaon Institute of Technology (BIT) Sundargarh, Estd. 2026. Approved by AICTE, New Delhi & Affiliated to SCTE&VT, Govt. of Odisha. Offering Diploma in Mining, Mechanical, Electrical, Civil & AI-ML Engineering with 100% placement assistance.">
+  <meta name="keywords" content="BIT Bargaon, Bargaon Institute of Technology, Diploma Engineering Sundargarh, SCTE&VT Diploma Odisha, Mining Engineering Diploma, AICTE Approved Polytechnic Sundargarh">
+  <meta name="author" content="Bargaon Institute of Technology">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://bitbargaon.in/">
+
+  <!-- OPEN GRAPH / FACEBOOK / WHATSAPP -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://bitbargaon.in/">
+  <meta property="og:title" content="Bargaon Institute of Technology (BIT) | Premier Engineering Institution">
+  <meta property="og:description" content="AICTE approved & SCTE&VT affiliated polytechnic college in Sundargarh, Odisha. Modern engineering labs, 280 Mbps Wi-Fi, and top industrial placements.">
+  <meta property="og:image" content="https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/BITLogo.png">
+  <meta property="og:site_name" content="Bargaon Institute of Technology (BIT)">
+
   <!-- FAVICONS -->
   <link rel="icon" type="image/x-icon" href="favicon.ico">
   <link rel="icon" type="image/png" href="favicon.png">
 
-  <!-- GOOGLE FONTS -->
+  <!-- GOOGLE TYPOGRAPHY (Ivy League & Modern Sans) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- SCHEMA.ORG STRUCTURED DATA -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Bargaon Institute of Technology",
+    "alternateName": "BIT Bargaon",
+    "url": "https://bitbargaon.in/",
+    "logo": "https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/BITLogo.png",
+    "foundingDate": "2026",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "At/Po: Bargaon",
+      "addressLocality": "Sundargarh",
+      "addressRegion": "Odisha",
+      "postalCode": "770016",
+      "addressCountry": "IN"
+    },
+    "telephone": ["+91-7327078543", "+91-9668464875", "+91-9040178545"],
+    "email": "bitbargaon2026@gmail.com"
+  }
+
+    // ===================================================================
+    // DYNAMIC SAMS ODISHA NOTICE SYNC (Auto-updates from notices.json)
+    // ===================================================================
+    async function initSamsNoticeSync() {
+      try {
+        const response = await fetch('notices.json?t=' + Date.now());
+        if (!response.ok) return;
+        const data = await response.json();
+        if (data && data.notices && data.notices.length > 0) {
+          const track = document.getElementById('samsNoticeTrack');
+          if (track) {
+            const htmlPieces = data.notices.map(n => {
+              return `<span class="sams-notice-item">
+                📢 <strong>${n.tag}:</strong> ${n.text}
+                ${n.url ? `<a href="${n.url}" target="_blank" rel="noopener noreferrer" style="color: #ffd700; font-weight: 700; margin-left: 4px;">View Details ↗</a>` : ''}
+              </span>`;
+            });
+            track.innerHTML = htmlPieces.join('&nbsp;&nbsp;•&nbsp;&nbsp;');
+          }
+        }
+      } catch (err) {
+        console.log('SAMS local fallback notice active.');
+      }
+    }
+    document.addEventListener('DOMContentLoaded', initSamsNoticeSync);
+
+  </script>
 
   <style>
+    /* ==========================================================================
+       ROYAL ACADEMIC DESIGN SYSTEM (OXFORD NAVY & IMPERIAL GOLD)
+       ========================================================================== */
     :root {
-      --primary: #0a2240;
-      --primary-dark: #061528;
-      --accent: #c59b27;
-      --accent-light: #e5b83b;
-      --text-light: #f8fafc;
-      --text-muted: #94a3b8;
+      --oxford-blue: #061a33;
+      --navy-deep: #0a2240;
+      --navy-medium: #11335d;
+      --navy-light: #1c4b82;
+      --gold-primary: #c59b27;
+      --gold-light: #e5b83b;
+      --gold-bright: #ffd700;
+      --gold-dark: #9a7313;
+      --gold-gradient: linear-gradient(135deg, #dfb743 0%, #c59b27 50%, #9a7313 100%);
+      --gold-shimmer: linear-gradient(90deg, #c59b27, #ffd700, #c59b27);
+      
+      --bg-cream: #faf9f6;
+      --bg-light: #f4f6fa;
+      --card-white: #ffffff;
+      
+      --text-main: #1e293b;
+      --text-muted: #596780;
+      --text-light: #94a3b8;
+      
+      --border-subtle: #e2e8f0;
       --border-gold: rgba(197, 155, 39, 0.35);
+      
+      --font-serif-regal: 'Cinzel', Georgia, serif;
+      --font-serif-editorial: 'Playfair Display', Georgia, serif;
+      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      
+      --shadow-sm: 0 2px 8px rgba(6, 26, 51, 0.05);
+      --shadow-md: 0 8px 24px rgba(6, 26, 51, 0.08);
+      --shadow-lg: 0 16px 40px rgba(6, 26, 51, 0.12);
+      --shadow-gold: 0 8px 30px rgba(197, 155, 39, 0.28);
+      
+      --radius-sm: 6px;
+      --radius-md: 10px;
+      --radius-lg: 16px;
+      --radius-full: 9999px;
     }
 
     * {
@@ -33,407 +125,2296 @@
       padding: 0;
     }
 
-    body {
-      font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
-      background: radial-gradient(circle at 50% 20%, #13335e 0%, #0a2240 50%, #051120 100%);
-      color: var(--text-light);
-      min-height: 100vh;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      align-items: center;
-      text-align: center;
-      padding: 30px 20px;
-      position: relative;
-      overflow-x: hidden;
+    html {
+      scroll-behavior: smooth;
+      font-size: 16px;
     }
 
-    body::before {
-      content: '';
-      position: absolute;
-      top: 0; left: 0; right: 0; bottom: 0;
-      background: 
-        radial-gradient(circle at 50% 30%, rgba(197, 155, 39, 0.12) 0%, transparent 60%),
-        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
-      background-size: 100% 100%, 40px 40px, 40px 40px;
-      pointer-events: none;
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-cream);
+      color: var(--text-main);
+      line-height: 1.65;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+      transition: all 0.25s ease;
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+      display: block;
     }
 
     .container {
-      max-width: 880px;
       width: 100%;
-      margin: auto;
-      position: relative;
-      z-index: 2;
+      max-width: 1240px;
+      margin: 0 auto;
+      padding: 0 24px;
     }
 
-    /* College Crest Header */
-    .brand-box {
-      display: inline-flex;
-      flex-direction: column;
-      align-items: center;
-      margin-bottom: 24px;
-    }
-
-    .college-logo {
-      width: 95px;
-      height: 95px;
-      object-fit: contain;
-      background: #ffffff;
-      border-radius: 50%;
-      padding: 6px;
-      box-shadow: 0 0 30px rgba(197, 155, 39, 0.4), 0 4px 15px rgba(0, 0, 0, 0.5);
-      border: 3px solid var(--accent);
-      margin-bottom: 16px;
-      animation: pulseGlow 3s infinite alternate;
-    }
-
-    @keyframes pulseGlow {
-      0% { box-shadow: 0 0 20px rgba(197, 155, 39, 0.3); }
-      100% { box-shadow: 0 0 40px rgba(197, 155, 39, 0.6); }
-    }
-
-    .inst-title {
-      font-family: 'Cinzel', Georgia, serif;
-      font-size: 1.6rem;
-      font-weight: 800;
-      letter-spacing: 1.5px;
-      color: #ffffff;
-      text-transform: uppercase;
-      text-shadow: 0 2px 10px rgba(0,0,0,0.5);
-    }
-
-    .inst-subtitle {
-      font-size: 0.86rem;
-      color: var(--accent-light);
-      text-transform: uppercase;
-      letter-spacing: 2.5px;
-      font-weight: 700;
-      margin-top: 4px;
-    }
-
-    /* Main Coming Soon Banner Card */
-    .main-card {
-      background: rgba(10, 34, 64, 0.78);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      border: 1px solid var(--border-gold);
-      border-radius: 16px;
-      padding: 42px 32px;
-      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
-      margin-bottom: 30px;
-    }
-
-    .status-badge {
+    /* ==========================================================================
+       UTILITY & TYPOGRAPHY
+       ========================================================================== */
+    .section-eyebrow {
       display: inline-flex;
       align-items: center;
       gap: 8px;
-      background: rgba(197, 155, 39, 0.15);
-      color: var(--accent-light);
-      border: 1px solid var(--border-gold);
-      padding: 6px 18px;
-      border-radius: 50px;
-      font-size: 0.82rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 1.2px;
-      margin-bottom: 20px;
-    }
-
-    .status-dot {
-      width: 8px;
-      height: 8px;
-      background: #10b981;
-      border-radius: 50%;
-      box-shadow: 0 0 8px #10b981;
-      animation: blink 1.5s infinite;
-    }
-
-    @keyframes blink {
-      0%, 100% { opacity: 1; }
-      50% { opacity: 0.3; }
-    }
-
-    h1 {
-      font-family: 'Cinzel', Georgia, serif;
-      font-size: 2.5rem;
+      font-size: 0.8rem;
       font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      color: var(--gold-dark);
+      margin-bottom: 12px;
+      background: rgba(197, 155, 39, 0.12);
+      padding: 6px 16px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border-gold);
+    }
+
+    .section-title {
+      font-family: var(--font-serif-regal);
+      font-size: 2.35rem;
+      font-weight: 800;
+      color: var(--oxford-blue);
       line-height: 1.25;
       margin-bottom: 16px;
-      color: #ffffff;
+      letter-spacing: -0.5px;
     }
 
-    h1 span {
-      background: linear-gradient(135deg, #ffd700 0%, #c59b27 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    .lead-text {
+    .section-desc {
       font-size: 1.05rem;
-      line-height: 1.65;
-      color: #cbd5e1;
-      max-width: 660px;
-      margin: 0 auto 30px;
+      color: var(--text-muted);
+      max-width: 680px;
+      margin: 0 auto;
     }
 
-    /* Countdown Timer for 3 Months */
-    .countdown-grid {
-      display: flex;
+    .section-header-center {
+      text-align: center;
+      margin-bottom: 50px;
+    }
+
+    /* BUTTONS */
+    .btn {
+      display: inline-flex;
+      align-items: center;
       justify-content: center;
-      gap: 16px;
-      margin-bottom: 35px;
-      flex-wrap: wrap;
-    }
-
-    .time-box {
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      border-radius: 12px;
-      padding: 16px 20px;
-      min-width: 95px;
-      box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
-    }
-
-    .time-val {
-      font-family: 'Cinzel', serif;
-      font-size: 2.3rem;
-      font-weight: 800;
-      color: #ffffff;
-      line-height: 1;
-    }
-
-    .time-label {
-      font-size: 0.72rem;
-      color: var(--accent-light);
-      text-transform: uppercase;
-      letter-spacing: 1.5px;
+      gap: 10px;
+      padding: 13px 26px;
+      border-radius: var(--radius-sm);
       font-weight: 700;
-      margin-top: 8px;
-    }
-
-    /* Action Buttons */
-    .action-group {
-      display: flex;
-      justify-content: center;
-      gap: 14px;
-      flex-wrap: wrap;
+      font-size: 0.94rem;
+      cursor: pointer;
+      border: none;
+      transition: all 0.25s cubic-bezier(0.2, 0.8, 0.2, 1);
+      text-decoration: none;
     }
 
     .btn-gold {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: linear-gradient(135deg, #c59b27 0%, #9a7313 100%);
+      background: var(--gold-gradient);
       color: #ffffff;
-      border: 1px solid #d4af37;
-      padding: 13px 26px;
-      border-radius: 6px;
-      font-weight: 700;
-      font-size: 0.92rem;
-      text-decoration: none;
-      box-shadow: 0 6px 20px rgba(197, 155, 39, 0.35);
-      transition: all 0.25s ease;
+      border: 1px solid var(--gold-light);
+      box-shadow: 0 4px 16px rgba(197, 155, 39, 0.35);
     }
 
     .btn-gold:hover {
-      background: linear-gradient(135deg, #d4af37 0%, #a67c1e 100%);
+      background: linear-gradient(135deg, #ffd700 0%, #c59b27 100%);
       transform: translateY(-2px);
       box-shadow: 0 8px 25px rgba(197, 155, 39, 0.5);
-    }
-
-    .btn-outline {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: rgba(255, 255, 255, 0.05);
       color: #ffffff;
-      border: 1px solid rgba(255, 255, 255, 0.25);
-      padding: 13px 24px;
-      border-radius: 6px;
-      font-weight: 600;
-      font-size: 0.92rem;
-      text-decoration: none;
-      transition: all 0.25s ease;
     }
 
-    .btn-outline:hover {
-      background: rgba(255, 255, 255, 0.15);
+    .btn-navy {
+      background: var(--navy-deep);
+      color: #ffffff;
+      border: 1px solid var(--navy-light);
+      box-shadow: 0 4px 16px rgba(6, 26, 51, 0.2);
+    }
+
+    .btn-navy:hover {
+      background: var(--navy-medium);
+      transform: translateY(-2px);
+      color: #ffffff;
+    }
+
+    .btn-outline-white {
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      backdrop-filter: blur(8px);
+    }
+
+    .btn-outline-white:hover {
+      background: rgba(255, 255, 255, 0.2);
       border-color: #ffffff;
       transform: translateY(-2px);
     }
 
-    /* Institutional Details Bar */
-    .info-bar {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 16px;
-      margin-top: 28px;
-      padding-top: 25px;
-      border-top: 1px solid rgba(255, 255, 255, 0.1);
-      text-align: left;
+    /* ==========================================================================
+       TOP STATUTORY NOTICE & ACCREDITATION BANNER
+       ========================================================================== */
+    .top-statutory-bar {
+      background: #041021;
+      color: #cbd5e1;
+      font-size: 0.82rem;
+      border-bottom: 1px solid rgba(197, 155, 39, 0.25);
+      padding: 8px 0;
     }
 
-    .info-item h4 {
+    .top-bar-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .statutory-badges {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      flex-wrap: wrap;
+    }
+
+    .statutory-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      color: #e2e8f0;
+      font-weight: 600;
+    }
+
+    .statutory-item span.gold-tag {
+      color: var(--gold-light);
+      font-weight: 800;
+    }
+
+    .top-contact-links {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .top-contact-links a {
+      color: #cbd5e1;
+      font-weight: 600;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .top-contact-links a:hover {
+      color: var(--gold-light);
+    }
+
+    .fees-badge-link {
+      background: rgba(16, 185, 129, 0.15);
+      border: 1px solid #10b981;
+      color: #34d399 !important;
+      padding: 3px 10px;
+      border-radius: var(--radius-full);
+      font-weight: 800;
       font-size: 0.78rem;
-      color: var(--accent-light);
+    }
+
+    /* ==========================================================================
+       REGAL ACADEMIC HEADER & NAVBAR
+       ========================================================================== */
+    .site-header {
+      background: #ffffff;
+      box-shadow: 0 4px 20px rgba(6, 26, 51, 0.08);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 3px solid var(--gold-primary);
+    }
+
+    .header-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 0;
+    }
+
+    .brand-link {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      text-decoration: none;
+    }
+
+    .header-crest {
+      width: 60px;
+      height: 60px;
+      object-fit: contain;
+      filter: drop-shadow(0 2px 6px rgba(0,0,0,0.15));
+    }
+
+    .brand-text-col {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-title {
+      font-family: var(--font-serif-regal);
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--oxford-blue);
+      letter-spacing: 0.5px;
+      line-height: 1.15;
+    }
+
+    .brand-subtitle {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--gold-dark);
+      text-transform: uppercase;
+      letter-spacing: 1.8px;
+      margin-top: 2px;
+    }
+
+    /* DESKTOP NAV */
+    .desktop-nav {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .nav-item {
+      padding: 8px 14px;
+      font-size: 0.92rem;
+      font-weight: 700;
+      color: var(--navy-deep);
+      border-radius: var(--radius-sm);
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .nav-item:hover, .nav-item.active {
+      color: var(--gold-dark);
+      background: rgba(197, 155, 39, 0.08);
+    }
+
+    .nav-btn-apply {
+      margin-left: 10px;
+      padding: 9px 20px;
+      font-size: 0.88rem;
+    }
+
+    /* MOBILE HAMBURGER BUTTON */
+    .mobile-menu-toggle {
+      display: none;
+      background: transparent;
+      border: 1px solid var(--border-gold);
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      cursor: pointer;
+      color: var(--oxford-blue);
+      font-weight: 800;
+      font-size: 1.1rem;
+    }
+
+    /* ==========================================================================
+       HERO STAGE: MAJESTIC IVY-LEAGUE BANNER
+       ========================================================================== */
+    .hero-section {
+      background: 
+        radial-gradient(circle at 80% 20%, rgba(197, 155, 39, 0.18) 0%, transparent 50%),
+        radial-gradient(circle at 10% 80%, rgba(28, 75, 130, 0.3) 0%, transparent 60%),
+        linear-gradient(135deg, #051326 0%, #0a2240 60%, #07172b 100%);
+      color: #ffffff;
+      padding: 90px 0 100px;
+      position: relative;
+      overflow: hidden;
+      border-bottom: 4px solid var(--gold-primary);
+    }
+
+    .hero-section::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0; bottom: 0;
+      background: 
+        linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+      background-size: 40px 40px;
+      pointer-events: none;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.25fr 0.95fr;
+      gap: 50px;
+      align-items: center;
+      position: relative;
+      z-index: 2;
+    }
+
+    .hero-badge-row {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(197, 155, 39, 0.16);
+      border: 1px solid var(--border-gold);
+      padding: 6px 18px;
+      border-radius: var(--radius-full);
+      font-size: 0.82rem;
+      font-weight: 800;
+      color: var(--gold-bright);
+      letter-spacing: 1.5px;
+      text-transform: uppercase;
+      margin-bottom: 24px;
+    }
+
+    .hero-badge-dot {
+      width: 8px;
+      height: 8px;
+      background: var(--gold-bright);
+      border-radius: 50%;
+      box-shadow: 0 0 10px var(--gold-bright);
+    }
+
+    .hero-heading {
+      font-family: var(--font-serif-regal);
+      font-size: 3.4rem;
+      font-weight: 900;
+      line-height: 1.15;
+      letter-spacing: -0.5px;
+      margin-bottom: 20px;
+      color: #ffffff;
+    }
+
+    .hero-heading span.gold-text {
+      background: linear-gradient(135deg, #fff2b2 0%, #ffd700 50%, #c59b27 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      display: inline-block;
+    }
+
+    .hero-lead {
+      font-size: 1.15rem;
+      line-height: 1.7;
+      color: #cbd5e1;
+      margin-bottom: 35px;
+      max-width: 580px;
+    }
+
+    .hero-cta-group {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+      margin-bottom: 45px;
+    }
+
+    /* KEY STATS COUNTER BAR */
+    .hero-stats-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+      border-top: 1px solid rgba(255, 255, 255, 0.15);
+      padding-top: 30px;
+    }
+
+    .stat-box {
+      border-right: 1px solid rgba(255, 255, 255, 0.1);
+      padding-right: 12px;
+    }
+
+    .stat-box:last-child {
+      border-right: none;
+    }
+
+    .stat-number {
+      font-family: var(--font-serif-regal);
+      font-size: 2.2rem;
+      font-weight: 900;
+      color: var(--gold-bright);
+      line-height: 1;
+      margin-bottom: 4px;
+    }
+
+    .stat-label {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: #94a3b8;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      line-height: 1.3;
+    }
+
+    /* HERO RIGHT: INTERACTIVE ADMISSIONS CARD */
+    .hero-form-card {
+      background: #ffffff;
+      color: var(--text-main);
+      border-radius: var(--radius-lg);
+      padding: 34px 30px;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
+      border: 2px solid var(--gold-primary);
+      position: relative;
+    }
+
+    .hero-form-card::before {
+      content: 'ADMISSIONS 2026-27';
+      position: absolute;
+      top: -14px;
+      right: 24px;
+      background: var(--gold-gradient);
+      color: #ffffff;
+      font-size: 0.75rem;
+      font-weight: 800;
+      padding: 4px 14px;
+      border-radius: var(--radius-full);
+      letter-spacing: 1px;
+      box-shadow: 0 4px 12px rgba(197, 155, 39, 0.4);
+    }
+
+    .form-card-title {
+      font-family: var(--font-serif-regal);
+      font-size: 1.45rem;
+      font-weight: 800;
+      color: var(--oxford-blue);
+      margin-bottom: 6px;
+    }
+
+    .form-card-subtitle {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 22px;
+    }
+
+    .quick-form-group {
+      margin-bottom: 14px;
+    }
+
+    .quick-label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--oxford-blue);
+      margin-bottom: 5px;
+    }
+
+    .quick-input, .quick-select {
+      width: 100%;
+      padding: 11px 14px;
+      border: 1px solid var(--border-subtle);
+      border-radius: var(--radius-sm);
+      font-size: 0.92rem;
+      font-family: inherit;
+      color: var(--text-main);
+      background: #f8fafc;
+      transition: all 0.2s ease;
+    }
+
+    .quick-input:focus, .quick-select:focus {
+      outline: none;
+      border-color: var(--gold-primary);
+      background: #ffffff;
+      box-shadow: 0 0 0 3px rgba(197, 155, 39, 0.15);
+    }
+
+    .quick-apply-btn {
+      width: 100%;
+      margin-top: 10px;
+      padding: 13px;
+      font-size: 0.96rem;
+    }
+
+    .direct-helpline-box {
+      margin-top: 18px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border-subtle);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 0.85rem;
+    }
+
+    .direct-helpline-box a {
+      color: var(--navy-medium);
+      font-weight: 800;
+    }
+
+    /* ==========================================================================
+       TICKER / LATEST OFFICIAL ANNOUNCEMENTS
+       ========================================================================== */
+    .announcements-ticker-bar {
+      background: var(--oxford-blue);
+      border-bottom: 1px solid var(--border-gold);
+      padding: 10px 0;
+      color: #ffffff;
+    }
+
+    .ticker-container {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .ticker-label {
+      background: var(--gold-gradient);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      padding: 4px 12px;
+      border-radius: var(--radius-sm);
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .ticker-content {
+      overflow: hidden;
+      white-space: nowrap;
+      font-size: 0.88rem;
+      color: #e2e8f0;
+    }
+
+    .ticker-content a {
+      color: var(--gold-bright);
+      font-weight: 700;
+      margin-left: 6px;
+      text-decoration: underline;
+    }
+
+    /* ==========================================================================
+       ABOUT & TRUST SECTION (BADAGAN INSTITUTIONAL GROUP)
+       ========================================================================== */
+    .about-section {
+      padding: 90px 0;
+      background: #ffffff;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 60px;
+      align-items: center;
+    }
+
+    .about-image-wrapper {
+      position: relative;
+    }
+
+    .about-main-img {
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-lg);
+      border: 4px solid #ffffff;
+      width: 100%;
+      height: 480px;
+      object-fit: cover;
+    }
+
+    .about-experience-badge {
+      position: absolute;
+      bottom: -20px;
+      right: -20px;
+      background: var(--navy-deep);
+      color: #ffffff;
+      border: 3px solid var(--gold-primary);
+      border-radius: var(--radius-md);
+      padding: 20px 24px;
+      box-shadow: var(--shadow-gold);
+      text-align: center;
+    }
+
+    .exp-number {
+      font-family: var(--font-serif-regal);
+      font-size: 2.2rem;
+      font-weight: 900;
+      color: var(--gold-bright);
+      line-height: 1;
+    }
+
+    .exp-text {
+      font-size: 0.8rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      margin-top: 4px;
+      color: #cbd5e1;
+    }
+
+    .about-content-col h2 {
+      font-family: var(--font-serif-regal);
+      font-size: 2.3rem;
+      font-weight: 800;
+      color: var(--oxford-blue);
+      line-height: 1.25;
+      margin-bottom: 20px;
+    }
+
+    .about-p {
+      color: var(--text-muted);
+      font-size: 1.02rem;
+      line-height: 1.75;
+      margin-bottom: 20px;
+    }
+
+    .about-features-list {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px;
+      margin: 28px 0 35px;
+    }
+
+    .feature-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+    }
+
+    .feature-icon-bullet {
+      width: 24px;
+      height: 24px;
+      background: rgba(197, 155, 39, 0.15);
+      color: var(--gold-dark);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 900;
+      font-size: 0.85rem;
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .feature-title {
+      font-weight: 800;
+      color: var(--oxford-blue);
+      font-size: 0.95rem;
+      margin-bottom: 2px;
+    }
+
+    .feature-sub {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+    }
+
+    /* ==========================================================================
+       LEADERSHIP & GOVERNING BODY
+       ========================================================================== */
+    .leadership-section {
+      padding: 90px 0;
+      background: var(--bg-light);
+    }
+
+    .leaders-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    .leader-card {
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      padding: 32px 28px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border-subtle);
+      border-top: 4px solid var(--gold-primary);
+      transition: all 0.3s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .leader-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      border-top-color: var(--navy-medium);
+    }
+
+    .leader-role-tag {
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--gold-dark);
+      margin-bottom: 8px;
+    }
+
+    .leader-name {
+      font-family: var(--font-serif-regal);
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--oxford-blue);
+      margin-bottom: 6px;
+    }
+
+    .leader-title {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      margin-bottom: 16px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--border-subtle);
+    }
+
+    .leader-quote {
+      font-family: var(--font-serif-editorial);
+      font-style: italic;
+      color: #334155;
+      font-size: 0.98rem;
+      line-height: 1.65;
+      margin-bottom: 18px;
+      flex-grow: 1;
+    }
+
+    .leader-footer {
+      font-size: 0.84rem;
+      font-weight: 700;
+      color: var(--navy-light);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    /* ==========================================================================
+       ACADEMIC PROGRAMMES (5 ENGINEERING BRANCHES)
+       ========================================================================== */
+    .programs-section {
+      padding: 90px 0;
+      background: #ffffff;
+    }
+
+    .programs-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    .program-card {
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border-subtle);
+      transition: all 0.35s ease;
+      display: flex;
+      flex-direction: column;
+      position: relative;
+    }
+
+    .program-card:hover {
+      transform: translateY(-6px);
+      box-shadow: var(--shadow-lg);
+      border-color: var(--gold-primary);
+    }
+
+    .program-img-wrap {
+      position: relative;
+      height: 200px;
+      overflow: hidden;
+    }
+
+    .program-img-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .program-card:hover .program-img-wrap img {
+      transform: scale(1.08);
+    }
+
+    .intake-badge {
+      position: absolute;
+      top: 14px;
+      right: 14px;
+      background: var(--navy-deep);
+      color: var(--gold-bright);
+      font-size: 0.78rem;
+      font-weight: 800;
+      padding: 5px 12px;
+      border-radius: var(--radius-full);
+      border: 1px solid var(--border-gold);
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+
+    .program-body {
+      padding: 26px 24px;
+      display: flex;
+      flex-direction: column;
+      flex-grow: 1;
+    }
+
+    .program-meta {
+      font-size: 0.8rem;
+      font-weight: 700;
+      color: var(--gold-dark);
       text-transform: uppercase;
       letter-spacing: 1px;
       margin-bottom: 6px;
     }
 
-    .info-item p, .info-item a {
-      font-size: 0.86rem;
-      color: #cbd5e1;
-      text-decoration: none;
-      line-height: 1.5;
+    .program-title {
+      font-family: var(--font-serif-regal);
+      font-size: 1.35rem;
+      font-weight: 800;
+      color: var(--oxford-blue);
+      margin-bottom: 12px;
+      line-height: 1.3;
     }
 
-    .info-item a:hover {
-      color: #ffffff;
-      text-decoration: underline;
+    .program-desc {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+      margin-bottom: 20px;
+      flex-grow: 1;
     }
 
-    /* Footer Notice */
-    footer {
-      font-size: 0.8rem;
-      color: #64748b;
-      margin-top: 30px;
+    .program-skills-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 20px;
+    }
+
+    .program-skills-list li {
+      font-size: 0.85rem;
+      color: #334155;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .program-skills-list li::before {
+      content: '✓';
+      color: var(--gold-dark);
+      font-weight: 900;
+    }
+
+    .program-action-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-top: 18px;
+      border-top: 1px solid var(--border-subtle);
+    }
+
+    .program-link {
+      font-size: 0.88rem;
+      font-weight: 800;
+      color: var(--navy-medium);
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .program-link:hover {
+      color: var(--gold-dark);
+    }
+
+    /* ==========================================================================
+       FACILITIES SHOWCASE (DAY SCHOLAR & COMMUTING AMENITIES)
+       ========================================================================== */
+    .facilities-section {
+      padding: 90px 0;
+      background: var(--bg-light);
+    }
+
+    .facilities-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 24px;
+    }
+
+    .facility-card {
+      background: #ffffff;
+      border-radius: var(--radius-md);
+      padding: 28px 22px;
+      box-shadow: var(--shadow-sm);
+      border: 1px solid var(--border-subtle);
+      transition: all 0.3s ease;
+      text-align: center;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    .facility-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow-md);
+      border-color: var(--gold-primary);
+    }
+
+    .facility-icon-circle {
+      width: 65px;
+      height: 65px;
+      border-radius: 50%;
+      background: rgba(10, 34, 64, 0.05);
+      color: var(--navy-deep);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      margin-bottom: 18px;
+      border: 2px solid rgba(197, 155, 39, 0.2);
+      transition: all 0.3s ease;
+    }
+
+    .facility-card:hover .facility-icon-circle {
+      background: var(--navy-deep);
+      color: var(--gold-bright);
+      border-color: var(--gold-primary);
+    }
+
+    .facility-title {
+      font-family: var(--font-serif-regal);
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--oxford-blue);
+      margin-bottom: 10px;
+    }
+
+    .facility-text {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+    }
+
+    /* ==========================================================================
+       CAMPUS PHOTO GALLERY WITH LIGHTBOX
+       ========================================================================== */
+    .gallery-section {
+      padding: 90px 0;
+      background: #ffffff;
+    }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    .gallery-item {
       position: relative;
-      z-index: 2;
+      border-radius: var(--radius-md);
+      overflow: hidden;
+      height: 240px;
+      cursor: pointer;
+      box-shadow: var(--shadow-sm);
     }
 
-    @media (max-width: 600px) {
-      h1 { font-size: 1.85rem; }
-      .main-card { padding: 30px 20px; }
-      .countdown-grid { gap: 10px; }
-      .time-box { min-width: 70px; padding: 10px 14px; }
-      .time-val { font-size: 1.6rem; }
-      .action-group { flex-direction: column; }
-      .btn-gold, .btn-outline { width: 100%; justify-content: center; }
+    .gallery-item.span-2 {
+      grid-column: span 2;
+    }
+
+    .gallery-thumb {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.5s ease;
+    }
+
+    .gallery-item:hover .gallery-thumb {
+      transform: scale(1.06);
+    }
+
+    .gallery-overlay {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to top, rgba(6, 26, 51, 0.85) 0%, rgba(6, 26, 51, 0.2) 60%, transparent 100%);
+      opacity: 0;
+      transition: opacity 0.3s ease;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      padding: 20px;
+    }
+
+    .gallery-item:hover .gallery-overlay {
+      opacity: 1;
+    }
+
+    .gallery-caption {
+      font-family: var(--font-serif-regal);
+      font-size: 1.05rem;
+      font-weight: 700;
+      color: #ffffff;
+    }
+
+    .gallery-tag {
+      font-size: 0.75rem;
+      color: var(--gold-bright);
+      text-transform: uppercase;
+      letter-spacing: 1px;
+      font-weight: 800;
+      margin-bottom: 4px;
+    }
+
+    /* ==========================================================================
+       PLACEMENTS & RECRUITERS
+       ========================================================================== */
+    .placement-banner-section {
+      padding: 80px 0;
+      background: var(--navy-deep);
+      color: #ffffff;
+      border-top: 3px solid var(--gold-primary);
+      border-bottom: 3px solid var(--gold-primary);
+    }
+
+    .placement-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 50px;
+      align-items: center;
+    }
+
+    .placement-lead-title {
+      font-family: var(--font-serif-regal);
+      font-size: 2.2rem;
+      font-weight: 800;
+      margin-bottom: 16px;
+    }
+
+    .placement-lead-p {
+      font-size: 1.05rem;
+      color: #cbd5e1;
+      line-height: 1.7;
+      margin-bottom: 24px;
+    }
+
+    .recruiter-pill-box {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .recruiter-pill {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: #f8fafc;
+      padding: 10px 18px;
+      border-radius: var(--radius-sm);
+      font-weight: 700;
+      font-size: 0.9rem;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .recruiter-pill:hover {
+      background: rgba(197, 155, 39, 0.2);
+      border-color: var(--gold-light);
+      color: var(--gold-bright);
+    }
+
+    /* ==========================================================================
+       STUDENT DOWNLOADS & STATUTORY COMMITTEES
+       ========================================================================== */
+    .statutory-section {
+      padding: 90px 0;
+      background: var(--bg-cream);
+    }
+
+    .statutory-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+    }
+
+    .statutory-card {
+      background: #ffffff;
+      border-radius: var(--radius-md);
+      padding: 26px;
+      border: 1px solid var(--border-subtle);
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+    }
+
+    .statutory-icon {
+      font-size: 1.8rem;
+      margin-bottom: 12px;
+    }
+
+    .statutory-card h4 {
+      font-family: var(--font-serif-regal);
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--oxford-blue);
+      margin-bottom: 8px;
+    }
+
+    .statutory-card p {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      line-height: 1.55;
+      margin-bottom: 16px;
+      flex-grow: 1;
+    }
+
+    .pdf-download-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #f8fafc;
+      border: 1px solid var(--border-subtle);
+      padding: 8px 14px;
+      border-radius: var(--radius-sm);
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--navy-medium);
+      transition: all 0.2s ease;
+      text-decoration: none;
+    }
+
+    .pdf-download-btn:hover {
+      background: var(--navy-deep);
+      color: #ffffff;
+      border-color: var(--navy-deep);
+    }
+
+    /* ==========================================================================
+       CONTACT & LOCATION DUAL SECTION
+       ========================================================================== */
+    .contact-section {
+      padding: 90px 0;
+      background: #ffffff;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+    }
+
+    .campus-box {
+      background: var(--bg-light);
+      border-radius: var(--radius-lg);
+      padding: 34px 30px;
+      border: 1px solid var(--border-subtle);
+      border-top: 4px solid var(--gold-primary);
+    }
+
+    .campus-badge {
+      font-size: 0.78rem;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 1.5px;
+      color: var(--gold-dark);
+      margin-bottom: 6px;
+    }
+
+    .campus-name {
+      font-family: var(--font-serif-regal);
+      font-size: 1.4rem;
+      font-weight: 800;
+      color: var(--oxford-blue);
+      margin-bottom: 16px;
+    }
+
+    .contact-detail-line {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      margin-bottom: 14px;
+      font-size: 0.92rem;
+      color: #334155;
+    }
+
+    .contact-icon {
+      font-size: 1.1rem;
+      color: var(--gold-dark);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    /* ==========================================================================
+       ROYAL ACADEMIC FOOTER
+       ========================================================================== */
+    .site-footer {
+      background: #030d1a;
+      color: #94a3b8;
+      padding: 70px 0 25px;
+      border-top: 4px solid var(--gold-primary);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr 1.2fr;
+      gap: 40px;
+      margin-bottom: 50px;
+    }
+
+    .footer-brand h3 {
+      font-family: var(--font-serif-regal);
+      font-size: 1.35rem;
+      color: #ffffff;
+      font-weight: 800;
+      margin-bottom: 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    .footer-brand p {
+      font-size: 0.9rem;
+      line-height: 1.65;
+      color: #94a3b8;
+      margin-bottom: 20px;
+    }
+
+    .footer-heading {
+      font-family: var(--font-serif-regal);
+      font-size: 1.05rem;
+      color: #ffffff;
+      font-weight: 700;
+      margin-bottom: 18px;
+      position: relative;
+      padding-bottom: 8px;
+    }
+
+    .footer-heading::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 30px;
+      height: 2px;
+      background: var(--gold-primary);
+    }
+
+    .footer-nav-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+
+    .footer-nav-list li {
+      margin-bottom: 10px;
+    }
+
+    .footer-nav-list a {
+      color: #cbd5e1;
+      font-size: 0.88rem;
+      transition: all 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .footer-nav-list a:hover {
+      color: var(--gold-bright);
+      transform: translateX(3px);
+    }
+
+    .footer-bottom {
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      padding-top: 25px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.82rem;
+      color: #64748b;
+    }
+
+    /* ==========================================================================
+       MODAL & LIGHTBOX
+       ========================================================================== */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(3, 13, 26, 0.85);
+      backdrop-filter: blur(8px);
+      z-index: 9999;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: #ffffff;
+      border-radius: var(--radius-lg);
+      max-width: 600px;
+      width: 100%;
+      padding: 34px;
+      position: relative;
+      box-shadow: 0 25px 60px rgba(0,0,0,0.5);
+      border: 2px solid var(--gold-primary);
+      animation: modalFadeIn 0.25s ease-out;
+    }
+
+    @keyframes modalFadeIn {
+      from { opacity: 0; transform: translateY(20px) scale(0.97); }
+      to { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .modal-close {
+      position: absolute;
+      top: 18px;
+      right: 18px;
+      background: #f1f5f9;
+      border: none;
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      cursor: pointer;
+      font-size: 1rem;
+      font-weight: 800;
+      color: #475569;
+    }
+
+    .modal-close:hover {
+      background: #e2e8f0;
+      color: #0f172a;
+    }
+
+    /* FLOATING WHATSAPP BUTTON */
+    .floating-whatsapp {
+      position: fixed;
+      bottom: 24px;
+      right: 24px;
+      background: #25d366;
+      color: #ffffff;
+      width: 54px;
+      height: 54px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 6px 20px rgba(37, 211, 102, 0.4);
+      z-index: 900;
+      cursor: pointer;
+      transition: transform 0.25s ease;
+    }
+
+    .floating-whatsapp:hover {
+      transform: scale(1.1);
+    }
+
+    .floating-whatsapp svg {
+      width: 30px;
+      height: 30px;
+      fill: #ffffff;
+    }
+
+    /* TOAST NOTIFICATION */
+    .toast-msg {
+      position: fixed;
+      bottom: 24px;
+      left: 50%;
+      transform: translateX(-50%) translateY(100px);
+      background: var(--navy-deep);
+      color: #ffffff;
+      padding: 14px 28px;
+      border-radius: var(--radius-full);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      border: 1px solid var(--gold-primary);
+      z-index: 10000;
+      font-size: 0.92rem;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      transition: transform 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+    }
+
+    .toast-msg.show {
+      transform: translateX(-50%) translateY(0);
+    }
+
+    /* ==========================================================================
+       RESPONSIVE MEDIA QUERIES
+       ========================================================================== */
+    @media (max-width: 1024px) {
+      .hero-grid { grid-template-columns: 1fr; gap: 40px; }
+      .about-grid { grid-template-columns: 1fr; }
+      .leaders-grid { grid-template-columns: 1fr 1fr; }
+      .programs-grid { grid-template-columns: 1fr 1fr; }
+      .facilities-grid { grid-template-columns: 1fr 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      .desktop-nav { display: none; }
+      .mobile-menu-toggle { display: block; }
+      .hero-heading { font-size: 2.35rem; }
+      .hero-stats-strip { grid-template-columns: 1fr 1fr; gap: 20px; }
+      .leaders-grid { grid-template-columns: 1fr; }
+      .programs-grid { grid-template-columns: 1fr; }
+      .facilities-grid { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: 1fr; }
+      .gallery-item.span-2 { grid-column: span 1; }
+      .placement-grid { grid-template-columns: 1fr; }
+      .statutory-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; }
+      .about-main-img { height: 320px; }
     }
   </style>
 </head>
 <body>
 
-  <div class="container">
-    <!-- Header Logo & Title -->
-    <div class="brand-box">
-      <img src="BITLogo.png" alt="BIT Bargaon Crest" class="college-logo" onerror="this.src='https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/BITLogo.png'">
-      <div class="inst-title">Bargaon Institute of Technology</div>
-      <div class="inst-subtitle">Sundargarh, Odisha • Estd. 2026</div>
-    </div>
-
-    <!-- Main Card -->
-    <div class="main-card">
-      <div class="status-badge">
-        <span class="status-dot"></span>
-        Major Digital Campus Overhaul • 3-Month Scheduled Development
+  <!-- 1. TOP STATUTORY & HELPLINE BAR -->
+  <div class="top-statutory-bar">
+    <div class="container top-bar-inner">
+      <div class="statutory-badges">
+        <span class="statutory-item">
+          🏛️ Approved by <span class="gold-tag">AICTE, New Delhi</span>
+        </span>
+        <span class="statutory-item">
+          📜 Affiliated to <span class="gold-tag">SCTE&amp;VT, Govt. of Odisha</span>
+        </span>
+        <span class="statutory-item">
+          📍 Estd. <span class="gold-tag">2026</span> • Sundargarh
+        </span>
       </div>
-
-      <h1>A Brand New Digital Campus<br><span>Is Launching In 3 Months</span></h1>
-      
-      <p class="lead-text">
-        Bargaon Institute of Technology is currently upgrading its official web infrastructure to deliver an ultra-fast, modern student portal, e-learning management system, and comprehensive admissions platform.
-      </p>
-
-      <!-- Dynamic Live Countdown for 3 Months (90 Days) -->
-      <div class="countdown-grid">
-        <div class="time-box">
-          <div class="time-val" id="days">90</div>
-          <div class="time-label">Days</div>
-        </div>
-        <div class="time-box">
-          <div class="time-val" id="hours">00</div>
-          <div class="time-label">Hours</div>
-        </div>
-        <div class="time-box">
-          <div class="time-val" id="minutes">00</div>
-          <div class="time-label">Minutes</div>
-        </div>
-        <div class="time-box">
-          <div class="time-val" id="seconds">00</div>
-          <div class="time-label">Seconds</div>
-        </div>
-      </div>
-
-      <!-- Essential Operational Links -->
-      <div class="action-group">
-        <a href="https://debxtech.infinityfree.io/login.php" target="_blank" rel="noopener noreferrer" class="btn-gold">
-          💳 Student Fees &amp; Dues Portal ↗
-        </a>
-        <a href="https://skill.samsodisha.gov.in/Website/diploma/Diphome.aspx" target="_blank" rel="noopener noreferrer" class="btn-outline">
-          🏛️ SAMS Odisha Admissions ↗
-        </a>
-        <a href="tel:+917327078543" class="btn-outline">
-          📞 Admission Desk: +91-7327078543
-        </a>
-      </div>
-
-      <!-- Campus Contact Details -->
-      <div class="info-bar">
-        <div class="info-item">
-          <h4>Campus Address</h4>
-          <p>At/Po: Bargaon, Dist: Sundargarh, Odisha — 770016</p>
-        </div>
-        <div class="info-item">
-          <h4>Admissions &amp; Helpline</h4>
-          <p>
-            <a href="tel:+917327078543">+91-7327078543</a> / <a href="tel:+919668464875">9668464875</a><br>
-            <a href="mailto:bitbargaon2026@gmail.com">bitbargaon2026@gmail.com</a>
-          </p>
-        </div>
-        <div class="info-item">
-          <h4>Approvals &amp; Affiliation</h4>
-          <p>Approved by AICTE, New Delhi &amp; Affiliated to SCTE&amp;VT, Govt. of Odisha</p>
-        </div>
+      <div class="top-contact-links">
+        <a href="tel:+917327078543">📞 +91-7327078543</a>
+        <a href="mailto:bitbargaon2026@gmail.com">✉️ bitbargaon2026@gmail.com</a>
       </div>
     </div>
   </div>
 
-  <footer>
-    © 2026 Bargaon Institute of Technology (BIT). A Unit of Sebati Devi Foundation under Badagan Institutional Group (BIG).
+  <!-- 2. REGAL ACADEMIC HEADER & NAVIGATION -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand-link">
+        <img src="BITLogo.png" alt="BIT Bargaon Crest" class="header-crest" onerror="this.src='https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/BITLogo.png'">
+        <div class="brand-text-col">
+          <span class="brand-title">Bargaon Institute of Technology</span>
+          <span class="brand-subtitle">Badagan Institutional Group (BIG) • Estd. 2026</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="desktop-nav">
+        <a href="index.html" class="nav-item active">Home</a>
+        <a href="about.html" class="nav-item">About Us</a>
+        <a href="academics.html" class="nav-item">Academics</a>
+        <a href="facilities.html" class="nav-item">Facilities</a>
+        <a href="placement.html" class="nav-item">Placements</a>
+        <a href="student-corner.html" class="nav-item">Student Corner</a>
+        <a href="committee.html" class="nav-item">Committees</a>
+        <a href="contact.html" class="nav-item">Contact</a>
+        <button onclick="openAdmissionModal()" class="btn btn-gold nav-btn-apply">Apply 2026-27</button>
+      </nav>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Toggle Navigation">
+        ☰ Menu
+      </button>
+    </div>
+  </header>
+
+  <!-- 3. LIVE ANNOUNCEMENTS TICKER BAR (SYNCED WITH SAMS ODISHA DIPLOMA PORTAL) -->
+  <div class="announcements-ticker-bar" id="samsTickerBar">
+    <div class="container ticker-container" style="display: flex; align-items: center; justify-content: space-between; gap: 16px;">
+      <div style="display: flex; align-items: center; gap: 10px; flex-shrink: 0;">
+        <span class="ticker-label" style="background: linear-gradient(135deg, #10b981 0%, #059669 100%); display: inline-flex; align-items: center; gap: 6px;">
+          <span style="width: 7px; height: 7px; background: #ffffff; border-radius: 50%; display: inline-block; animation: blink 1.5s infinite;"></span>
+          SAMS Odisha Live
+        </span>
+      </div>
+
+      <div class="ticker-content" id="samsNoticeTrack" style="overflow: hidden; white-space: nowrap; flex-grow: 1; font-size: 0.88rem;">
+        <span class="sams-notice-item">
+          🏛️ <strong>SAMS Diploma Notice:</strong> Common Application Form (CAF) &amp; Choice Filling active on SAMS Portal. Choose <strong>Bargaon Institute of Technology (BIT)</strong> for 1st Year &amp; Lateral Entry.
+          <a href="https://skill.samsodisha.gov.in/Website/diploma/Diphome.aspx" target="_blank" rel="noopener noreferrer">Open SAMS Portal ↗</a>
+        </span>
+        &nbsp;&nbsp;•&nbsp;&nbsp;
+        <span class="sams-notice-item">
+          📞 <strong>SAMS Sanjog Helpline:</strong> 155335 / 1800-345-6770 (6 AM - 10 PM) | BIT Direct Desk: +91-7327078543.
+        </span>
+        &nbsp;&nbsp;•&nbsp;&nbsp;
+        <span class="sams-notice-item">
+          ⚡ <strong>Spot Admissions 2026-27:</strong> Approved diploma seats across Mining (60), Mechanical (120), Electrical (120), Civil (30) &amp; AIML (30).
+          <a href="https://skill.samsodisha.gov.in/Website/diploma/Diphome.aspx" target="_blank" rel="noopener noreferrer">View Guidelines ↗</a>
+        </span>
+      </div>
+
+      <div style="flex-shrink: 0; display: flex; align-items: center; gap: 8px;">
+        <a href="https://skill.samsodisha.gov.in/Website/diploma/Diphome.aspx" target="_blank" rel="noopener noreferrer" style="font-size: 0.78rem; color: #ffd700; font-weight: 700; text-decoration: none; border: 1px solid rgba(255,215,0,0.3); padding: 3px 10px; border-radius: 4px;">
+          SAMS Portal ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- 4. HERO SECTION: MAJESTIC IVY-LEAGUE STAGE -->
+  <section class="hero-section">
+    <div class="container hero-grid">
+      <div class="hero-text-col">
+        <div class="hero-badge-row">
+          <span class="hero-badge-dot"></span>
+          Premier Technical Institution in Western Odisha
+        </div>
+
+        <h1 class="hero-heading">
+          Forging Tomorrow’s<br>
+          <span class="gold-text">Engineering Leaders</span>
+        </h1>
+
+        <p class="hero-lead">
+          Bargaon Institute of Technology (BIT) delivers industry-aligned engineering diploma education across a 150-acre state-of-the-art campus in Sundargarh, blending academic rigor with cutting-edge laboratories and placement assurance.
+        </p>
+
+        <div class="hero-cta-group">
+          <button onclick="openAdmissionModal()" class="btn btn-gold">
+            <span>Enquire Admissions 2026-27</span> ➔
+          </button>
+          <a href="#departments" class="btn btn-outline-white">
+            Explore 5 Engineering Branches
+          </a>
+        </div>
+
+        <!-- Key Academic Counters -->
+        <div class="hero-stats-strip">
+          <div class="stat-box">
+            <div class="stat-number">150+</div>
+            <div class="stat-label">Acres Green Campus</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number">360</div>
+            <div class="stat-label">Annual Seats Intake</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number">280</div>
+            <div class="stat-label">Mbps Dedicated Wi-Fi</div>
+          </div>
+          <div class="stat-box">
+            <div class="stat-number">100%</div>
+            <div class="stat-label">Placement Support</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Hero Fast-Track Admission Card -->
+      <div class="hero-card-col">
+        <div class="hero-form-card">
+          <h3 class="form-card-title">Admission Guidance Desk</h3>
+          <p class="form-card-subtitle">Connect with academic counselors for spot seat reservation and SAMS counseling support.</p>
+
+          <form onsubmit="handleQuickInquiry(event)">
+            <div class="quick-form-group">
+              <label class="quick-label">Full Name *</label>
+              <input type="text" id="quickName" class="quick-input" placeholder="e.g. Rahul Sharma" required>
+            </div>
+
+            <div class="quick-form-group">
+              <label class="quick-label">Mobile Number *</label>
+              <input type="tel" id="quickPhone" class="quick-input" placeholder="10-digit mobile number" required pattern="[0-9]{10}">
+            </div>
+
+            <div class="quick-form-group">
+              <label class="quick-label">Desired Engineering Branch *</label>
+              <select id="quickCourse" class="quick-select" required>
+                <option value="">-- Choose Branch --</option>
+                <option value="Mechanical">Diploma in Mechanical Engineering (120 Seats)</option>
+                <option value="Electrical">Diploma in Electrical Engineering (120 Seats)</option>
+                <option value="Mining">Diploma in Mining Engineering (60 Seats)</option>
+                <option value="Civil">Diploma in Civil Engineering (30 Seats)</option>
+                <option value="AIML">Diploma in AI &amp; Machine Learning (30 Seats)</option>
+              </select>
+            </div>
+
+            <button type="submit" class="btn btn-gold quick-apply-btn">Submit Inquiry ➔</button>
+          </form>
+
+          <div class="direct-helpline-box">
+            <span>Direct Counseling Line:</span>
+            <a href="tel:+917327078543">📞 +91-7327078543</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. ABOUT THE INSTITUTION & TRUST (BIG GROUP) -->
+  <section class="about-section" id="about">
+    <div class="container about-grid">
+      <div class="about-image-wrapper">
+        <img src="https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/1.jpg" alt="BIT Bargaon Academic Building" class="about-main-img">
+        <div class="about-experience-badge">
+          <div class="exp-number">150+</div>
+          <div class="exp-text">Acres Lush Campus</div>
+        </div>
+      </div>
+
+      <div class="about-content-col">
+        <div class="section-eyebrow">Institutional Heritage</div>
+        <h2>Nurturing Technological Excellence in Western Odisha</h2>
+        <p class="about-p">
+          Bargaon Institute of Technology (BIT), Estd. 2026, is established under the aegis of <strong>Badagan Institutional Group (BIG)</strong> and promoted by the Sebati Devi Foundation. Situated in the tranquil, pollution-free landscape of Bargaon, Sundargarh, the institution is dedicated to bridging rural talent with high-demand global industrial careers.
+        </p>
+        <p class="about-p">
+          Approved by AICTE New Delhi and affiliated to the State Council for Technical Education &amp; Vocational Training (SCTE&amp;VT), Govt. of Odisha, BIT offers rigorous curricula, high-tech industrial workshops, and expert mentorship.
+        </p>
+
+        <div class="about-features-list">
+          <div class="feature-item">
+            <span class="feature-icon-bullet">✓</span>
+            <div>
+              <div class="feature-title">AICTE &amp; SCTE&amp;VT Recognized</div>
+              <div class="feature-sub">Fully accredited government-recognized diploma courses.</div>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon-bullet">✓</span>
+            <div>
+              <div class="feature-title">Industrial Mining Corridor</div>
+              <div class="feature-sub">Proximity to Mahanadi Coalfields, Rourkela Steel, and L&amp;T.</div>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon-bullet">✓</span>
+            <div>
+              <div class="feature-title">High-Speed Wi-Fi Ecosystem</div>
+              <div class="feature-sub">280 Mbps seamless wireless across all academic blocks.</div>
+            </div>
+          </div>
+          <div class="feature-item">
+            <span class="feature-icon-bullet">✓</span>
+            <div>
+              <div class="feature-title">Dedicated Bus Transit Fleet</div>
+              <div class="feature-sub">Daily connectivity across Sundargarh, Jharsuguda &amp; Bargaon.</div>
+            </div>
+          </div>
+        </div>
+
+        <a href="about.html" class="btn btn-navy">Discover Institutional Profile ➔</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. EXECUTIVE LEADERSHIP (CHAIRMAN & PRINCIPAL) -->
+  <section class="leadership-section">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="section-eyebrow">Governance &amp; Mentorship</div>
+        <h2 class="section-title">Messages from Institutional Leaders</h2>
+        <p class="section-desc">Guiding the institution towards innovation, ethics, and quality technical pedagogy.</p>
+      </div>
+
+      <div class="leaders-grid">
+        <!-- Chairman -->
+        <div class="leader-card">
+          <span class="leader-role-tag">Chairman</span>
+          <h3 class="leader-name">Dr. Arun Kumar Nayak</h3>
+          <div class="leader-title">Chairman, Badagan Institutional Group (BIG)</div>
+          <p class="leader-quote">
+            "Education is the cornerstone of societal progress. Our objective at BIT Bargaon is to provide affordable, industry-ready technical education to every deserving student in Odisha, equipping them with both ethical integrity and global competence."
+          </p>
+          <div class="leader-footer">Sebati Devi Foundation ➔</div>
+        </div>
+
+        <!-- Principal -->
+        <div class="leader-card">
+          <span class="leader-role-tag">Principal (Diploma)</span>
+          <h3 class="leader-name">Mr. Akash Sahu</h3>
+          <div class="leader-title">Principal, Bargaon Institute of Technology</div>
+          <p class="leader-quote">
+            "At BIT Sundargarh, we are dedicated to nurturing the next generation of engineers and innovators. Our mission is to provide a robust academic framework, modern laboratories, and intensive soft-skills training suited to the global environment."
+          </p>
+          <div class="leader-footer">Academic Administration ➔</div>
+        </div>
+
+        <!-- Technical Director -->
+        <div class="leader-card">
+          <span class="leader-role-tag">Technical Director</span>
+          <h3 class="leader-name">Er. Subrat Kumar Biswal</h3>
+          <div class="leader-title">Technical Director, Management Board</div>
+          <p class="leader-quote">
+            "We offer comprehensive courses designed to equip students with the skills required to excel in a rapidly evolving technological landscape. Through hands-on laboratory immersion and industrial visits, we turn learners into practitioners."
+          </p>
+          <div class="leader-footer">Technical Operations ➔</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. ACADEMIC PROGRAMMES (5 ENGINEERING BRANCHES) -->
+  <section class="programs-section" id="departments">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="section-eyebrow">Academic Offerings</div>
+        <h2 class="section-title">AICTE Approved Diploma Programmes</h2>
+        <p class="section-desc">Practical, 3-year diploma engineering disciplines with extensive laboratory immersion and approved seat capacities.</p>
+      </div>
+
+      <div class="programs-grid">
+        <!-- Mechanical -->
+        <div class="program-card">
+          <div class="program-img-wrap">
+            <img src="https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/Mechanical%20Engineering.jpg" alt="Mechanical Engineering">
+            <span class="intake-badge">120 Approved Seats</span>
+          </div>
+          <div class="program-body">
+            <span class="program-meta">3 Years (6 Semesters)</span>
+            <h3 class="program-title">Mechanical Engineering</h3>
+            <p class="program-desc">Comprehensive manufacturing technology, thermodynamics, CAD/CAM drafting, CNC machining, and heavy plant operations.</p>
+            <ul class="program-skills-list">
+              <li>Lathe, Milling &amp; Machining Workshops</li>
+              <li>AutoCAD &amp; SolidWorks Design Labs</li>
+              <li>Thermal &amp; Fluid Dynamics Testing</li>
+            </ul>
+            <div class="program-action-row">
+              <a href="academics.html#mechanical" class="program-link">View Department ➔</a>
+              <button onclick="openAdmissionModal()" class="btn btn-gold" style="padding: 8px 16px; font-size: 0.82rem;">Apply</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Electrical -->
+        <div class="program-card">
+          <div class="program-img-wrap">
+            <img src="https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/Electrical%20Engineering.jpg" alt="Electrical Engineering">
+            <span class="intake-badge">120 Approved Seats</span>
+          </div>
+          <div class="program-body">
+            <span class="program-meta">3 Years (6 Semesters)</span>
+            <h3 class="program-title">Electrical Engineering</h3>
+            <p class="program-desc">Power generation, transmission grids, electrical machine drives, industrial PLC automation, and renewable energy systems.</p>
+            <ul class="program-skills-list">
+              <li>AC/DC Machines &amp; Transformers Lab</li>
+              <li>Power Electronics &amp; Circuit Simulators</li>
+              <li>Switchgear, Protection &amp; Safety Protocols</li>
+            </ul>
+            <div class="program-action-row">
+              <a href="academics.html#electrical" class="program-link">View Department ➔</a>
+              <button onclick="openAdmissionModal()" class="btn btn-gold" style="padding: 8px 16px; font-size: 0.82rem;">Apply</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mining -->
+        <div class="program-card">
+          <div class="program-img-wrap">
+            <img src="https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/Mining%20Engineering.jpg" alt="Mining Engineering">
+            <span class="intake-badge">60 Approved Seats</span>
+          </div>
+          <div class="program-body">
+            <span class="program-meta">3 Years (6 Semesters)</span>
+            <h3 class="program-title">Mining Engineering</h3>
+            <p class="program-desc">Strategic location in Sundargarh mineral belt. Surface &amp; underground mining, DGMS statutory regulations, rock mechanics, and surveying.</p>
+            <ul class="program-skills-list">
+              <li>Mine Surveying with Total Stations</li>
+              <li>Drilling, Blasting &amp; Ventilation Dynamics</li>
+              <li>Direct Traineeships in Coal &amp; Iron Mines</li>
+            </ul>
+            <div class="program-action-row">
+              <a href="academics.html#mining" class="program-link">View Department ➔</a>
+              <button onclick="openAdmissionModal()" class="btn btn-gold" style="padding: 8px 16px; font-size: 0.82rem;">Apply</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Civil -->
+        <div class="program-card">
+          <div class="program-img-wrap">
+            <img src="https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/Civil.jpg" alt="Civil Engineering">
+            <span class="intake-badge">30 Approved Seats</span>
+          </div>
+          <div class="program-body">
+            <span class="program-meta">3 Years (6 Semesters)</span>
+            <h3 class="program-title">Civil Engineering</h3>
+            <p class="program-desc">Structural design, geotechnical soil testing, digital surveying, hydraulic engineering, and modern highway infrastructure construction.</p>
+            <ul class="program-skills-list">
+              <li>Geotechnical &amp; Concrete Strength Labs</li>
+              <li>GPS &amp; Electronic Theodolite Surveying</li>
+              <li>Building Estimation, Quantity &amp; CAD</li>
+            </ul>
+            <div class="program-action-row">
+              <a href="academics.html#civil" class="program-link">View Department ➔</a>
+              <button onclick="openAdmissionModal()" class="btn btn-gold" style="padding: 8px 16px; font-size: 0.82rem;">Apply</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- AI & ML -->
+        <div class="program-card">
+          <div class="program-img-wrap">
+            <img src="https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/AIML.jpg" alt="AI and Machine Learning">
+            <span class="intake-badge">30 Approved Seats</span>
+          </div>
+          <div class="program-body">
+            <span class="program-meta">3 Years (6 Semesters)</span>
+            <h3 class="program-title">Artificial Intelligence &amp; ML</h3>
+            <p class="program-desc">Advanced computing diploma specializing in Python, predictive algorithmic modeling, deep neural networks, computer vision, and data science.</p>
+            <ul class="program-skills-list">
+              <li>GPU Accelerated Computing Laboratory</li>
+              <li>Python, TensorFlow &amp; OpenCV Stacks</li>
+              <li>Software Automation &amp; Web Systems</li>
+            </ul>
+            <div class="program-action-row">
+              <a href="academics.html#aiml" class="program-link">View Department ➔</a>
+              <button onclick="openAdmissionModal()" class="btn btn-gold" style="padding: 8px 16px; font-size: 0.82rem;">Apply</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Admission Overview Card -->
+        <div class="program-card" style="background: var(--navy-deep); color: #ffffff; border-color: var(--gold-primary);">
+          <div class="program-body" style="justify-content: center; text-align: center; padding: 40px 24px;">
+            <div style="font-size: 2.2rem; margin-bottom: 12px;">🎓</div>
+            <h3 style="font-family: var(--font-serif-regal); font-size: 1.5rem; color: #ffffff; margin-bottom: 12px;">Direct Spot Admissions</h3>
+            <p style="font-size: 0.92rem; color: #cbd5e1; line-height: 1.6; margin-bottom: 24px;">
+              Candidates passed 10th Standard with Mathematics &amp; Science can seek spot admissions or lateral entry (+2 Science / ITI).
+            </p>
+            <button onclick="openAdmissionModal()" class="btn btn-gold" style="width: 100%;">
+              Open Admission Guide ➔
+            </button>
+            <div style="margin-top: 16px;">
+              <a href="tel:+917327078543" style="color: var(--gold-bright); font-size: 0.88rem; font-weight: 700;">
+                📞 Call: +91-7327078543
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. CAMPUS FACILITIES (POINTS REMOVED & KEPT BLANK) -->
+  <section class="facilities-section" id="facilities">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="section-eyebrow">Infrastructure &amp; Amenities</div>
+        <h2 class="section-title">Campus Facilities</h2>
+      </div>
+
+      <div class="facilities-grid">
+        <!-- Campus Facilities points removed and kept blank as requested -->
+      </div>
+    </div>
+  </section>
+
+  <!-- 9. CAMPUS PHOTO GALLERY -->
+  <section class="gallery-section">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="section-eyebrow">Life at BIT</div>
+        <h2 class="section-title">Campus Photographic Gallery</h2>
+        <p class="section-desc">Snapshots of our lush green academic infrastructure, laboratories, and vibrant student community.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <div class="gallery-item span-2" onclick="openLightbox('https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/1.jpg', 'BIT Academic Building & Main Campus')">
+          <img src="https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/1.jpg" alt="BIT Academic Building" class="gallery-thumb">
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Infrastructure</span>
+            <div class="gallery-caption">BIT Main Campus &amp; Academic Block</div>
+          </div>
+        </div>
+
+        <div class="gallery-item" onclick="openLightbox('https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/2.jpg', 'Interactive Classroom Lecture')">
+          <img src="https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/2.jpg" alt="Classroom Interaction" class="gallery-thumb">
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Academics</span>
+            <div class="gallery-caption">Interactive Classroom Lecture</div>
+          </div>
+        </div>
+
+        <div class="gallery-item" onclick="openLightbox('https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/3.jpg', 'Faculty Mentorship & Student Guidance')">
+          <img src="https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/3.jpg" alt="Mentorship" class="gallery-thumb">
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Mentorship</span>
+            <div class="gallery-caption">Faculty Mentorship &amp; Guidance</div>
+          </div>
+        </div>
+
+        <div class="gallery-item" onclick="openLightbox('https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/4.jpg', 'Lush 150-Acre Campus Greenery')">
+          <img src="https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/4.jpg" alt="Campus Greenery" class="gallery-thumb">
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Campus Life</span>
+            <div class="gallery-caption">Lush 150-Acre Greenery</div>
+          </div>
+        </div>
+
+        <div class="gallery-item" onclick="openLightbox('https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/5.jpg', 'Technical Laboratory & Workshops')">
+          <img src="https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/5.jpg" alt="Technical Workshop" class="gallery-thumb">
+          <div class="gallery-overlay">
+            <span class="gallery-tag">Hands-on Labs</span>
+            <div class="gallery-caption">Technical Laboratory &amp; Workshops</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 10. PLACEMENTS & RECRUITERS -->
+  <section class="placement-banner-section">
+    <div class="container placement-grid">
+      <div>
+        <div class="section-eyebrow" style="background: rgba(255,255,255,0.1); color: var(--gold-bright); border-color: rgba(255,255,255,0.2);">Industry Readiness</div>
+        <h2 class="placement-lead-title">Dedicated Training &amp; Placement Cell</h2>
+        <p class="placement-lead-p">
+          BIT maintains an active Corporate Relations Cell ensuring rigorous pre-placement preparation: mock interviews, aptitude training, industrial safety certifications, and direct campus recruitment drives.
+        </p>
+        <a href="placement.html" class="btn btn-gold">Explore Placement Statistics ➔</a>
+      </div>
+
+      <div>
+        <div style="font-size: 0.85rem; font-weight: 800; text-transform: uppercase; letter-spacing: 1.5px; color: var(--gold-light); margin-bottom: 16px;">
+          Core Recruiter &amp; Industrial Collaborations
+        </div>
+        <div class="recruiter-pill-box">
+          <span class="recruiter-pill">🏢 Tata Steel</span>
+          <span class="recruiter-pill">⛏️ Mahanadi Coalfields Ltd (MCL)</span>
+          <span class="recruiter-pill">⚡ JSW Energy &amp; Steel</span>
+          <span class="recruiter-pill">🏗️ Larsen &amp; Toubro (L&amp;T)</span>
+          <span class="recruiter-pill">🏭 Jindal Steel &amp; Power</span>
+          <span class="recruiter-pill">⚙️ Vedanta Aluminium</span>
+          <span class="recruiter-pill">🚜 Ashok Leyland</span>
+          <span class="recruiter-pill">🔌 Schneider Electric</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 11. STATUTORY BODIES & OFFICIAL AICTE PDF DOWNLOADS -->
+  <section class="statutory-section">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="section-eyebrow">Institutional Transparency</div>
+        <h2 class="section-title">Statutory Committees &amp; Disclosures</h2>
+        <p class="section-desc">Compliant with AICTE and SCTE&amp;VT statutory mandates to safeguard student rights and institutional accountability.</p>
+      </div>
+
+      <div class="statutory-grid">
+        <!-- Anti-Ragging -->
+        <div class="statutory-card">
+          <div class="statutory-icon">🛡️</div>
+          <h4>Anti-Ragging Committee</h4>
+          <p>Zero tolerance policy enforced with 24x7 flying squads across campus and transport routes.</p>
+          <a href="https://diploma.bitbargaon.org/Page/PDF/Antiragging.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn">
+            📄 Anti-Ragging Order (PDF) ↗
+          </a>
+        </div>
+
+        <!-- Grievance -->
+        <div class="statutory-card">
+          <div class="statutory-icon">⚖️</div>
+          <h4>Grievance Redressal Cell</h4>
+          <p>Confidential mechanism for students and staff to raise academic, welfare, or administrative concerns.</p>
+          <a href="https://diploma.bitbargaon.org/Page/PDF/Student%20Grievence.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn">
+            📄 Grievance Order (PDF) ↗
+          </a>
+        </div>
+
+        <!-- Women Cell -->
+        <div class="statutory-card">
+          <div class="statutory-icon">👩‍💼</div>
+          <h4>Internal Complaint Committee</h4>
+          <p>Dedicated Women’s Cell ensuring gender equality, safety, and workplace dignity for female scholars.</p>
+          <a href="https://diploma.bitbargaon.org/Page/PDF/Women%20cell.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn">
+            📄 Women Cell Order (PDF) ↗
+          </a>
+        </div>
+
+        <!-- SC / ST -->
+        <div class="statutory-card">
+          <div class="statutory-icon">📜</div>
+          <h4>SC &amp; ST Committee</h4>
+          <p>Monitoring scholarship claims, social inclusion, and equal academic opportunities.</p>
+          <a href="https://diploma.bitbargaon.org/Page/PDF/SC%20Group.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn">
+            📄 SC/ST Order (PDF) ↗
+          </a>
+        </div>
+
+        <!-- RTI Cell -->
+        <div class="statutory-card">
+          <div class="statutory-icon">📑</div>
+          <h4>RTI Cell</h4>
+          <p>Public Information Officer (PIO) designated under Right to Information Act provisions.</p>
+          <a href="https://diploma.bitbargaon.org/Page/PDF/RTI%20Cell.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn">
+            📄 RTI Notification (PDF) ↗
+          </a>
+        </div>
+
+        <!-- Mandatory Disclosure -->
+        <div class="statutory-card">
+          <div class="statutory-icon">📋</div>
+          <h4>Mandatory Disclosures</h4>
+          <p>Official blueprints, faculty rosters, land titles, and AICTE Extension of Approval (EOA) records.</p>
+          <a href="https://diploma.bitbargaon.org/Page/PDF/Mandatory%20Disclosure.pdf" target="_blank" rel="noopener noreferrer" class="pdf-download-btn">
+            📄 Mandatory Disclosure (PDF) ↗
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 12. DUAL LOCATION & CONTACT DETAILS -->
+  <section class="contact-section" id="contact">
+    <div class="container">
+      <div class="section-header-center">
+        <div class="section-eyebrow">Institutional Access</div>
+        <h2 class="section-title">Campus &amp; Administrative Coordinates</h2>
+        <p class="section-desc">Visit our Sundargarh sprawling campus or contact our Bhubaneswar administrative liaison office.</p>
+      </div>
+
+      <div class="contact-grid">
+        <!-- Main Campus -->
+        <div class="campus-box">
+          <span class="campus-badge">Main Polytechnic Campus</span>
+          <h3 class="campus-name">Bargaon Institute of Technology (BIT)</h3>
+          
+          <div class="contact-detail-line">
+            <span class="contact-icon">📍</span>
+            <div><strong>Campus Address:</strong> At/Po: Bargaon, Dist: Sundargarh, Odisha — 770016</div>
+          </div>
+          <div class="contact-detail-line">
+            <span class="contact-icon">📞</span>
+            <div><strong>Admissions Desk:</strong> <a href="tel:+917327078543">+91-7327078543</a> / <a href="tel:+919668464875">+91-9668464875</a></div>
+          </div>
+          <div class="contact-detail-line">
+            <span class="contact-icon">✉️</span>
+            <div><strong>Email Portal:</strong> <a href="mailto:bitbargaon2026@gmail.com">bitbargaon2026@gmail.com</a></div>
+          </div>
+          
+        </div>
+
+        <!-- Administrative Liaison Office -->
+        <div class="campus-box">
+          <span class="campus-badge">Administrative Office</span>
+          <h3 class="campus-name">Bhubaneswar Liaison Office</h3>
+          
+          <div class="contact-detail-line">
+            <span class="contact-icon">📍</span>
+            <div><strong>Office Address:</strong> Jaydev Vihar, Near Biju Patnaik College Front, Post: Jaydev Vihar, Bhubaneswar, Odisha — 751013</div>
+          </div>
+          <div class="contact-detail-line">
+            <span class="contact-icon">📞</span>
+            <div><strong>Liaison Phone:</strong> <a href="tel:+919040178545">+91-9040178545</a> / <a href="tel:+917327078543">+91-7327078543</a></div>
+          </div>
+          <div class="contact-detail-line">
+            <span class="contact-icon">🏛️</span>
+            <div><strong>Trust:</strong> Sebati Devi Foundation under Badagan Institutional Group (BIG)</div>
+          </div>
+          <div class="contact-detail-line">
+            <span class="contact-icon">🌐</span>
+            <div><strong>Official Domain:</strong> <a href="https://bitbargaon.in">https://bitbargaon.in</a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 13. ROYAL ACADEMIC FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <h3>
+            <img src="BITLogo.png" alt="BIT Crest" style="height: 38px; width: auto; background: white; border-radius: 4px; padding: 2px;" onerror="this.src='https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/BITLogo.png'">
+            BIT Bargaon
+          </h3>
+          <p>
+            Bargaon Institute of Technology (BIT) is promoted by Sebati Devi Foundation under Badagan Institutional Group (BIG). Committed to empowering technical talent in Sundargarh, Odisha through industry-aligned engineering education.
+          </p>
+          
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Diploma Programmes</h4>
+          <ul class="footer-nav-list">
+            <li><a href="academics.html#mechanical">Mechanical Engineering (120 Seats)</a></li>
+            <li><a href="academics.html#electrical">Electrical Engineering (120 Seats)</a></li>
+            <li><a href="academics.html#mining">Mining Engineering (60 Seats)</a></li>
+            <li><a href="academics.html#civil">Civil Engineering (30 Seats)</a></li>
+            <li><a href="academics.html#aiml">AI &amp; Machine Learning (30 Seats)</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Quick Links</h4>
+          <ul class="footer-nav-list">
+            <li><a href="about.html">About Institute &amp; Trust</a></li>
+            <li><a href="academics.html">Academic Curriculum &amp; Syllabus</a></li>
+            <li><a href="facilities.html">Campus Amenities &amp; Wi-Fi</a></li>
+            <li><a href="placement.html">Training &amp; Placements</a></li>
+            <li><a href="student-corner.html">Student Corner &amp; Notices</a></li>
+            <li><a href="committee.html">Statutory Committees</a></li>
+            <li><a href="contact.html">Campus Location &amp; Directions</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-heading">Admissions &amp; Contact</h4>
+          <ul class="footer-nav-list">
+            <li><a href="tel:+917327078543">Admissions: +91-7327078543</a></li>
+            <li><a href="tel:+919668464875">Counseling: +91-9668464875</a></li>
+            <li><a href="tel:+919040178545">Bhubaneswar: +91-9040178545</a></li>
+            <li><a href="mailto:bitbargaon2026@gmail.com">bitbargaon2026@gmail.com</a></li>
+            <li><a href="https://skill.samsodisha.gov.in/Website/diploma/Diphome.aspx" target="_blank" rel="noopener noreferrer">SAMS Odisha Portal ↗</a></li>
+            <li><a href="https://scholarship.odisha.gov.in/website/scholarship-details" target="_blank" rel="noopener noreferrer">State Scholarship Portal ↗</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>
+          © 2026 Bargaon Institute of Technology (BIT), Sundargarh. All Rights Reserved.
+        </div>
+        <div style="color: #64748b;">
+          A Unit of Sebati Devi Foundation | Approved by AICTE, New Delhi &amp; Affiliated to SCTE&amp;VT, Govt. of Odisha
+        </div>
+      </div>
+    </div>
   </footer>
 
+  <!-- FLOATING WHATSAPP BUTTON -->
+  <a href="https://wa.me/917327078543?text=Hello%20BIT%20Bargaon,%20I%20would%20like%20more%20information%20regarding%20Diploma%20Engineering%20Admissions." target="_blank" rel="noopener noreferrer" class="floating-whatsapp" aria-label="WhatsApp Counselor">
+    <svg viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0 0 12.04 2z"></path></svg>
+  </a>
+
+  <!-- MODAL: ADMISSION GUIDANCE -->
+  <div class="modal-backdrop" id="admissionModal">
+    <div class="modal-box">
+      <button class="modal-close" onclick="closeModal('admissionModal')">✕</button>
+      <div style="margin-bottom: 20px;">
+        <span class="section-eyebrow">Admissions 2026-27</span>
+        <h3 style="font-family: var(--font-serif-regal); font-size: 1.45rem; font-weight: 800; color: var(--oxford-blue); margin-top: 6px;">How to Secure Your Seat</h3>
+      </div>
+
+      <div style="display: flex; flex-direction: column; gap: 14px; margin-bottom: 24px;">
+        <div style="background: #f8fafc; border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 14px 16px;">
+          <strong style="color: var(--oxford-blue); display: block; margin-bottom: 4px;">1. Online SAMS Odisha Counseling</strong>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 8px;">Select <strong>Bargaon Institute of Technology (BIT)</strong> as your first choice polytechnic during SAMS diploma choice locking.</p>
+          <a href="https://skill.samsodisha.gov.in/Website/diploma/Diphome.aspx" target="_blank" rel="noopener noreferrer" class="btn btn-navy" style="font-size: 0.8rem; padding: 6px 14px;">Open SAMS Portal ↗</a>
+        </div>
+
+        <div style="background: #f8fafc; border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 14px 16px;">
+          <strong style="color: var(--oxford-blue); display: block; margin-bottom: 4px;">2. Direct Spot Seat Reservation</strong>
+          <p style="font-size: 0.85rem; color: var(--text-muted); margin-bottom: 8px;">For management seats and lateral entry admissions (+2 Science or ITI):</p>
+          <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+            <a href="tel:+917327078543" class="btn btn-gold" style="font-size: 0.8rem; padding: 6px 14px;">📞 +91-7327078543</a>
+            <a href="tel:+919668464875" class="btn btn-navy" style="font-size: 0.8rem; padding: 6px 14px;">📞 +91-9668464875</a>
+          </div>
+        </div>
+
+        <div style="background: #f8fafc; border: 1px solid var(--border-subtle); border-radius: var(--radius-sm); padding: 14px 16px;">
+          <strong style="color: var(--oxford-blue); display: block; margin-bottom: 4px;">3. Campus Document Verification</strong>
+          <p style="font-size: 0.85rem; color: var(--text-muted);">Bring original 10th / 12th / ITI marksheets, Aadhaar card, and passport-size photographs to the Bargaon campus.</p>
+        </div>
+      </div>
+
+      <div style="text-align: right;">
+        <button onclick="closeModal('admissionModal')" class="btn btn-navy" style="font-size: 0.85rem; padding: 8px 18px;">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL: IMAGE LIGHTBOX -->
+  <div class="modal-backdrop" id="lightboxModal" onclick="closeModal('lightboxModal')">
+    <div onclick="event.stopPropagation()" style="position: relative; max-width: 900px; width: 100%; text-align: center;">
+      <button class="modal-close" onclick="closeModal('lightboxModal')" style="top: -45px; right: 0; background: white; color: black;">✕</button>
+      <img id="lightboxImg" src="" alt="Campus View" style="max-height: 80vh; margin: 0 auto; border-radius: var(--radius-md); box-shadow: var(--shadow-lg); border: 3px solid white;">
+      <div id="lightboxCaption" style="color: white; font-weight: 700; margin-top: 14px; font-size: 1.1rem; text-shadow: 0 2px 4px rgba(0,0,0,0.8); font-family: var(--font-serif-regal);"></div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div class="toast-msg" id="toastMsg">
+    <span>✅</span>
+    <span id="toastText">Inquiry submitted successfully! Our counseling desk will contact you shortly.</span>
+  </div>
+
+  <!-- JAVASCRIPT LOGIC -->
   <script>
-    // 3 Months Countdown: Set target date exactly 90 days from launch
-    // Persists target date in localStorage so the countdown continues accurately for returning visitors
-    let targetTimestamp = localStorage.getItem('bit_launch_date_3m');
-    if (!targetTimestamp) {
-      const targetDate = new Date();
-      targetDate.setDate(targetDate.getDate() + 90); // 90 days = 3 months
-      targetTimestamp = targetDate.getTime();
-      localStorage.setItem('bit_launch_date_3m', targetTimestamp);
-    } else {
-      targetTimestamp = parseInt(targetTimestamp, 10);
+    function openAdmissionModal() {
+      document.getElementById('admissionModal').classList.add('open');
     }
 
-    function updateCountdown() {
-      const now = new Date().getTime();
-      const difference = targetTimestamp - now;
+    function closeModal(id) {
+      document.getElementById(id).classList.remove('open');
+    }
 
-      if (difference <= 0) {
-        document.getElementById('days').textContent = '00';
-        document.getElementById('hours').textContent = '00';
-        document.getElementById('minutes').textContent = '00';
-        document.getElementById('seconds').textContent = '00';
-        return;
+    function openLightbox(src, caption) {
+      document.getElementById('lightboxImg').src = src;
+      document.getElementById('lightboxCaption').textContent = caption;
+      document.getElementById('lightboxModal').classList.add('open');
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toastMsg');
+      document.getElementById('toastText').textContent = msg;
+      toast.classList.add('show');
+      setTimeout(() => {
+        toast.classList.remove('show');
+      }, 4000);
+    }
+
+    function handleQuickInquiry(e) {
+      e.preventDefault();
+      const name = document.getElementById('quickName').value;
+      const phone = document.getElementById('quickPhone').value;
+      const course = document.getElementById('quickCourse').value;
+
+      showToast(`Thank you, ${name}! Your admission inquiry for ${course} has been registered.`);
+      e.target.reset();
+    }
+
+    function toggleMobileMenu() {
+      const nav = document.querySelector('.desktop-nav');
+      if (nav.style.display === 'flex') {
+        nav.style.display = 'none';
+      } else {
+        nav.style.display = 'flex';
+        nav.style.flexDirection = 'column';
+        nav.style.position = 'absolute';
+        nav.style.top = '100%';
+        nav.style.left = '0';
+        nav.style.right = '0';
+        nav.style.background = '#ffffff';
+        nav.style.padding = '20px';
+        nav.style.boxShadow = '0 10px 30px rgba(0,0,0,0.15)';
+        nav.style.borderBottom = '3px solid #c59b27';
       }
-
-      const d = Math.floor(difference / (1000 * 60 * 60 * 24));
-      const h = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-      const m = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
-      const s = Math.floor((difference % (1000 * 60)) / 1000);
-
-      document.getElementById('days').textContent = String(d).padStart(2, '0');
-      document.getElementById('hours').textContent = String(h).padStart(2, '0');
-      document.getElementById('minutes').textContent = String(m).padStart(2, '0');
-      document.getElementById('seconds').textContent = String(s).padStart(2, '0');
     }
 
-    setInterval(updateCountdown, 1000);
-    updateCountdown();
+    window.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        document.querySelectorAll('.modal-backdrop').forEach(m => m.classList.remove('open'));
+      }
+    });
+
+    // ===================================================================
+    // DYNAMIC SAMS ODISHA NOTICE SYNC (Auto-updates from notices.json)
+    // ===================================================================
+    async function initSamsNoticeSync() {
+      try {
+        const response = await fetch('notices.json?t=' + Date.now());
+        if (!response.ok) return;
+        const data = await response.json();
+        if (data && data.notices && data.notices.length > 0) {
+          const track = document.getElementById('samsNoticeTrack');
+          if (track) {
+            const htmlPieces = data.notices.map(n => {
+              return `<span class="sams-notice-item">
+                📢 <strong>${n.tag}:</strong> ${n.text}
+                ${n.url ? `<a href="${n.url}" target="_blank" rel="noopener noreferrer" style="color: #ffd700; font-weight: 700; margin-left: 4px;">View Details ↗</a>` : ''}
+              </span>`;
+            });
+            track.innerHTML = htmlPieces.join('&nbsp;&nbsp;•&nbsp;&nbsp;');
+          }
+        }
+      } catch (err) {
+        console.log('SAMS local fallback notice active.');
+      }
+    }
+    document.addEventListener('DOMContentLoaded', initSamsNoticeSync);
+
   </script>
 </body>
 </html>
