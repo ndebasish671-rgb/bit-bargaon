@@ -261,9 +261,9 @@
     .top-statutory-bar {
       background: #041021;
       color: #cbd5e1;
-      font-size: 0.82rem;
+      font-size: 0.8rem;
       border-bottom: 1px solid rgba(197, 155, 39, 0.25);
-      padding: 8px 0;
+      padding: 7px 0;
     }
 
     .top-bar-inner {
@@ -287,6 +287,7 @@
       gap: 6px;
       color: #e2e8f0;
       font-weight: 600;
+      white-space: nowrap;
     }
 
     .statutory-item span.gold-tag {
@@ -297,7 +298,8 @@
     .top-contact-links {
       display: flex;
       align-items: center;
-      gap: 18px;
+      gap: 14px;
+      flex-wrap: wrap;
     }
 
     .top-contact-links a {
@@ -306,10 +308,129 @@
       display: inline-flex;
       align-items: center;
       gap: 6px;
+      white-space: nowrap;
     }
 
     .top-contact-links a:hover {
       color: var(--gold-light);
+    }
+
+    .top-portal-pill {
+      background: rgba(197, 155, 39, 0.2);
+      border: 1px solid rgba(197, 155, 39, 0.6);
+      color: #ffd700 !important;
+      padding: 3px 10px;
+      border-radius: 4px;
+      font-weight: 800 !important;
+      font-size: 0.78rem;
+      transition: all 0.2s ease;
+      white-space: nowrap;
+    }
+    .top-portal-pill:hover {
+      background: rgba(197, 155, 39, 0.35);
+      color: #ffffff !important;
+    }
+
+    /* TICKER STYLES */
+    .announcements-ticker-bar {
+      background: var(--oxford-blue);
+      border-bottom: 1px solid var(--border-gold);
+      padding: 7px 0;
+      color: #ffffff;
+      overflow: hidden;
+      width: 100%;
+    }
+
+    .ticker-container {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      width: 100%;
+    }
+
+    .ticker-badge-wrap {
+      flex-shrink: 0;
+    }
+
+    .ticker-label {
+      background: linear-gradient(135deg, #10b981 0%, #059669 100%);
+      color: #ffffff;
+      font-weight: 800;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.5px;
+      padding: 4px 10px;
+      border-radius: var(--radius-sm);
+      white-space: nowrap;
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .ticker-live-dot {
+      width: 7px;
+      height: 7px;
+      background: #ffffff;
+      border-radius: 50%;
+      display: inline-block;
+      animation: blink 1.5s infinite;
+    }
+
+    .ticker-content {
+      overflow: hidden;
+      white-space: nowrap;
+      font-size: 0.85rem;
+      flex-grow: 1;
+      min-width: 0;
+    }
+
+    .ticker-track-animate {
+      display: inline-block;
+      white-space: nowrap;
+      animation: tickerMarquee 32s linear infinite;
+    }
+    .ticker-track-animate:hover {
+      animation-play-state: paused;
+    }
+
+    @keyframes tickerMarquee {
+      0% { transform: translateX(0); }
+      100% { transform: translateX(-50%); }
+    }
+
+    .ticker-actions-wrap {
+      flex-shrink: 0;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .ticker-btn-portal {
+      font-size: 0.75rem;
+      background: #c59b27;
+      color: #061a33 !important;
+      font-weight: 800;
+      padding: 3px 10px;
+      border-radius: 4px;
+      white-space: nowrap;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .ticker-btn-sams {
+      font-size: 0.75rem;
+      color: #ffd700 !important;
+      font-weight: 700;
+      border: 1px solid rgba(255,215,0,0.3);
+      padding: 3px 8px;
+      border-radius: 4px;
+      white-space: nowrap;
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
     }
 
     .fees-badge-link {
@@ -1512,23 +1633,31 @@
       position: fixed;
       bottom: 24px;
       left: 50%;
-      transform: translateX(-50%) translateY(100px);
+      transform: translateX(-50%) translateY(30px);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
       background: var(--navy-deep);
       color: #ffffff;
-      padding: 14px 28px;
+      padding: 12px 24px;
       border-radius: var(--radius-full);
-      box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+      box-shadow: 0 10px 30px rgba(0,0,0,0.5);
       border: 1px solid var(--gold-primary);
       z-index: 10000;
-      font-size: 0.92rem;
+      font-size: 0.88rem;
       font-weight: 700;
       display: flex;
       align-items: center;
       gap: 10px;
-      transition: transform 0.35s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      transition: all 0.3s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+      max-width: 90vw;
+      text-align: center;
     }
 
     .toast-msg.show {
+      opacity: 1;
+      visibility: visible;
+      pointer-events: auto;
       transform: translateX(-50%) translateY(0);
     }
 
@@ -1545,10 +1674,122 @@
     }
 
     @media (max-width: 768px) {
+      .top-statutory-bar {
+        padding: 6px 0;
+      }
+      .top-bar-inner {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        gap: 6px;
+      }
+      .statutory-badges {
+        justify-content: center;
+        gap: 8px;
+        font-size: 0.72rem;
+      }
+      .statutory-item {
+        font-size: 0.72rem;
+      }
+      .top-contact-links {
+        justify-content: center;
+        gap: 12px;
+        width: 100%;
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+        padding-top: 5px;
+      }
+      .top-email-link {
+        display: none !important; /* Hide long email on small screens to eliminate ugly wrapping */
+      }
+      .top-phone-link {
+        font-size: 0.76rem;
+        white-space: nowrap !important;
+      }
+      .top-portal-pill {
+        font-size: 0.74rem;
+        padding: 2px 8px;
+        white-space: nowrap !important;
+      }
+
+      /* Header Responsive Adjustments */
+      .brand-title {
+        font-size: 1.15rem;
+        line-height: 1.2;
+      }
+      .brand-subtitle {
+        font-size: 0.68rem;
+        letter-spacing: 0.8px;
+      }
+      .header-crest {
+        width: 46px;
+        height: 46px;
+      }
+      .mobile-menu-toggle {
+        padding: 6px 12px;
+        font-size: 0.92rem;
+      }
+
+      /* Ticker Responsive Adjustments */
+      .announcements-ticker-bar {
+        padding: 5px 0;
+      }
+      .ticker-container {
+        gap: 8px;
+      }
+      .ticker-label {
+        font-size: 0.68rem;
+        padding: 3px 7px;
+      }
+      .ticker-content {
+        font-size: 0.76rem;
+      }
+      .ticker-btn-portal {
+        display: none !important; /* Hide duplicate button in ticker on mobile; already in top bar */
+      }
+      .ticker-btn-sams {
+        font-size: 0.68rem;
+        padding: 2px 6px;
+      }
+
       .portal-banner-grid { grid-template-columns: 1fr !important; gap: 24px !important; }
       .desktop-nav { display: none; }
+      .desktop-nav.mobile-active {
+        display: flex !important;
+        flex-direction: column;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        right: 0;
+        background: #061a33;
+        padding: 18px 24px;
+        box-shadow: 0 16px 36px rgba(0,0,0,0.6);
+        border-bottom: 3px solid #c59b27;
+        z-index: 9999;
+        gap: 8px;
+      }
+      .desktop-nav.mobile-active a {
+        color: #f1f5f9 !important;
+        font-size: 0.95rem;
+        padding: 10px 14px;
+        border-radius: 4px;
+        border-bottom: 1px solid rgba(255,255,255,0.06);
+        text-decoration: none;
+        display: block;
+      }
+      .desktop-nav.mobile-active a:hover,
+      .desktop-nav.mobile-active a.active {
+        color: #ffd700 !important;
+        background: rgba(197, 155, 39, 0.15);
+      }
+      .desktop-nav.mobile-active .portal-nav-pill {
+        background: #c59b27 !important;
+        color: #061a33 !important;
+        font-weight: 800;
+        text-align: center;
+        margin-top: 6px;
+      }
       .mobile-menu-toggle { display: block; }
-      .hero-heading { font-size: 2.35rem; }
+      .hero-heading { font-size: 2.15rem; }
       .hero-stats-strip { grid-template-columns: 1fr 1fr; gap: 20px; }
       .leaders-grid { grid-template-columns: 1fr; }
       .programs-grid { grid-template-columns: 1fr; }
@@ -1580,11 +1821,11 @@
         </span>
       </div>
       <div class="top-contact-links">
-        <a href="https://bit-bargaon-portal.web.app/" target="_blank" rel="noopener noreferrer" style="background: rgba(197, 155, 39, 0.22); border: 1px solid rgba(197, 155, 39, 0.5); color: #ffd700; padding: 3px 12px; border-radius: 4px; font-weight: 700; display: inline-flex; align-items: center; gap: 6px; text-decoration: none; font-size: 0.8rem; transition: all 0.2s ease;">
-          🎓 Student Information Portal ↗
+        <a href="https://bit-bargaon-portal.web.app/" target="_blank" rel="noopener noreferrer" class="top-portal-pill">
+          🎓 Student Portal ↗
         </a>
-        <a href="tel:+917327078543">📞 +91-7327078543</a>
-        <a href="mailto:bitbargaon2026@gmail.com">✉️ bitbargaon2026@gmail.com</a>
+        <a href="tel:+917327078543" class="top-phone-link">📞 +91-7327078543</a>
+        <a href="mailto:bitbargaon2026@gmail.com" class="top-email-link">✉️ bitbargaon2026@gmail.com</a>
       </div>
     </div>
   </div>
@@ -1623,36 +1864,48 @@
 
   <!-- 3. LIVE ANNOUNCEMENTS TICKER BAR (SYNCED WITH SAMS ODISHA DIPLOMA PORTAL) -->
   <div class="announcements-ticker-bar" id="samsTickerBar">
-    <div class="container ticker-container" style="display: flex; align-items: center; justify-content: space-between; gap: 16px;">
-      <div style="display: flex; align-items: center; gap: 10px; flex-shrink: 0;">
-        <span class="ticker-label" style="background: linear-gradient(135deg, #10b981 0%, #059669 100%); display: inline-flex; align-items: center; gap: 6px;">
-          <span style="width: 7px; height: 7px; background: #ffffff; border-radius: 50%; display: inline-block; animation: blink 1.5s infinite;"></span>
-          SAMS Odisha Live
+    <div class="container ticker-container">
+      <div class="ticker-badge-wrap">
+        <span class="ticker-label">
+          <span class="ticker-live-dot"></span>
+          SAMS Live
         </span>
       </div>
 
-      <div class="ticker-content" id="samsNoticeTrack" style="overflow: hidden; white-space: nowrap; flex-grow: 1; font-size: 0.88rem;">
-        <span class="sams-notice-item">
-          🏛️ <strong>SAMS Diploma Notice:</strong> Common Application Form (CAF) &amp; Choice Filling active on SAMS Portal. Choose <strong>Bargaon Institute of Technology (BIT)</strong> for 1st Year &amp; Lateral Entry.
-          <a href="https://skill.samsodisha.gov.in/Website/diploma/Diphome.aspx" target="_blank" rel="noopener noreferrer">Open SAMS Portal ↗</a>
-        </span>
-        &nbsp;&nbsp;•&nbsp;&nbsp;
-        <span class="sams-notice-item">
-          📞 <strong>SAMS Sanjog Helpline:</strong> 155335 / 1800-345-6770 (6 AM - 10 PM) | BIT Direct Desk: +91-7327078543.
-        </span>
-        &nbsp;&nbsp;•&nbsp;&nbsp;
-        <span class="sams-notice-item">
-          ⚡ <strong>Spot Admissions 2026-27:</strong> Approved diploma seats across Mining (60), Mechanical (120), Electrical (120), Civil (30) &amp; AIML (30).
-          <a href="https://skill.samsodisha.gov.in/Website/diploma/Diphome.aspx" target="_blank" rel="noopener noreferrer">View Guidelines ↗</a>
-        </span>
+      <div class="ticker-content" id="samsNoticeTrack">
+        <div class="ticker-track-animate">
+          <span class="sams-notice-item">
+            🏛️ <strong>SAMS Diploma Notice:</strong> Common Application Form (CAF) &amp; Choice Filling active on SAMS Portal. Choose <strong>Bargaon Institute of Technology (BIT)</strong> for 1st Year &amp; Lateral Entry.
+            <a href="https://skill.samsodisha.gov.in/Website/diploma/Diphome.aspx" target="_blank" rel="noopener noreferrer" style="color: #ffd700; font-weight: 700; margin-left: 4px;">Open SAMS Portal ↗</a>
+          </span>
+          &nbsp;&nbsp;•&nbsp;&nbsp;
+          <span class="sams-notice-item">
+            📞 <strong>SAMS Sanjog Helpline:</strong> 155335 / 1800-345-6770 (6 AM - 10 PM) | BIT Direct Desk: +91-7327078543.
+          </span>
+          &nbsp;&nbsp;•&nbsp;&nbsp;
+          <span class="sams-notice-item">
+            ⚡ <strong>Spot Admissions 2026-27:</strong> Approved diploma seats across Mining (60), Mechanical (120), Electrical (120), Civil (30) &amp; AIML (30).
+            <a href="https://skill.samsodisha.gov.in/Website/diploma/Diphome.aspx" target="_blank" rel="noopener noreferrer" style="color: #ffd700; font-weight: 700; margin-left: 4px;">View Guidelines ↗</a>
+          </span>
+          &nbsp;&nbsp;•&nbsp;&nbsp;
+          <!-- Seamless loop duplicate -->
+          <span class="sams-notice-item">
+            🏛️ <strong>SAMS Diploma Notice:</strong> Common Application Form (CAF) &amp; Choice Filling active on SAMS Portal. Choose <strong>Bargaon Institute of Technology (BIT)</strong> for 1st Year &amp; Lateral Entry.
+            <a href="https://skill.samsodisha.gov.in/Website/diploma/Diphome.aspx" target="_blank" rel="noopener noreferrer" style="color: #ffd700; font-weight: 700; margin-left: 4px;">Open SAMS Portal ↗</a>
+          </span>
+          &nbsp;&nbsp;•&nbsp;&nbsp;
+          <span class="sams-notice-item">
+            📞 <strong>SAMS Sanjog Helpline:</strong> 155335 / 1800-345-6770 (6 AM - 10 PM) | BIT Direct Desk: +91-7327078543.
+          </span>
+        </div>
       </div>
 
-      <div style="flex-shrink: 0; display: flex; align-items: center; gap: 8px;">
-        <a href="https://bit-bargaon-portal.web.app/" target="_blank" rel="noopener noreferrer" style="font-size: 0.78rem; background: #c59b27; color: #061a33; font-weight: 800; text-decoration: none; padding: 4px 12px; border-radius: 4px; display: inline-flex; align-items: center; gap: 4px; box-shadow: 0 2px 8px rgba(197,155,39,0.3); transition: all 0.2s;">
-          Student Portal ↗
+      <div class="ticker-actions-wrap">
+        <a href="https://bit-bargaon-portal.web.app/" target="_blank" rel="noopener noreferrer" class="ticker-btn-portal">
+          Portal ↗
         </a>
-        <a href="https://skill.samsodisha.gov.in/Website/diploma/Diphome.aspx" target="_blank" rel="noopener noreferrer" style="font-size: 0.78rem; color: #ffd700; font-weight: 700; text-decoration: none; border: 1px solid rgba(255,215,0,0.3); padding: 3px 10px; border-radius: 4px; display: inline-flex; align-items: center; gap: 4px; transition: all 0.2s;">
-          SAMS Portal ↗
+        <a href="https://skill.samsodisha.gov.in/Website/diploma/Diphome.aspx" target="_blank" rel="noopener noreferrer" class="ticker-btn-sams">
+          SAMS ↗
         </a>
       </div>
     </div>
@@ -2375,25 +2628,28 @@
 
     function toggleMobileMenu() {
       const nav = document.querySelector('.desktop-nav');
-      if (nav.style.display === 'flex') {
-        nav.style.display = 'none';
-      } else {
-        nav.style.display = 'flex';
-        nav.style.flexDirection = 'column';
-        nav.style.position = 'absolute';
-        nav.style.top = '100%';
-        nav.style.left = '0';
-        nav.style.right = '0';
-        nav.style.background = '#ffffff';
-        nav.style.padding = '20px';
-        nav.style.boxShadow = '0 10px 30px rgba(0,0,0,0.15)';
-        nav.style.borderBottom = '3px solid #c59b27';
-      }
+      if (!nav) return;
+      nav.classList.toggle('mobile-active');
     }
+
+    // Close mobile nav when clicking a link
+    document.addEventListener('DOMContentLoaded', () => {
+      const navLinks = document.querySelectorAll('.desktop-nav a');
+      navLinks.forEach(link => {
+        link.addEventListener('click', () => {
+          const nav = document.querySelector('.desktop-nav');
+          if (nav && nav.classList.contains('mobile-active')) {
+            nav.classList.remove('mobile-active');
+          }
+        });
+      });
+    });
 
     window.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
         document.querySelectorAll('.modal-backdrop').forEach(m => m.classList.remove('open'));
+        const nav = document.querySelector('.desktop-nav');
+        if (nav) nav.classList.remove('mobile-active');
       }
     });
 
@@ -2414,7 +2670,8 @@
                 ${n.url ? `<a href="${n.url}" target="_blank" rel="noopener noreferrer" style="color: #ffd700; font-weight: 700; margin-left: 4px;">View Details ↗</a>` : ''}
               </span>`;
             });
-            track.innerHTML = htmlPieces.join('&nbsp;&nbsp;•&nbsp;&nbsp;');
+            const content = htmlPieces.join('&nbsp;&nbsp;•&nbsp;&nbsp;');
+            track.innerHTML = `<div class="ticker-track-animate">${content}&nbsp;&nbsp;•&nbsp;&nbsp;${content}</div>`;
           }
         }
       } catch (err) {
