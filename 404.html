@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Coming Soon | Bargaon Institute of Technology (BIT)</title>
+  <title>Page Not Found | Bargaon Institute of Technology (BIT)</title>
   <meta name="description" content="Official website of Bargaon Institute of Technology (BIT), Sundargarh is currently undergoing scheduled upgrades. A brand new digital campus experience is launching in 3 months.">
   <meta name="robots" content="noindex, follow">
   
@@ -320,7 +320,7 @@
   <div class="container">
     <!-- Header Logo & Title -->
     <div class="brand-box">
-      <img src="BITLogo.png" alt="BIT Bargaon Crest" class="college-logo" onerror="this.src='https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/BITLogo.png'">
+      <img src="BITLogo.png" alt="BIT Bargaon Crest" class="college-logo" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/BITLogo.png'">
       <div class="inst-title">Bargaon Institute of Technology</div>
       <div class="inst-subtitle">Sundargarh, Odisha • Estd. 2026</div>
     </div>
@@ -329,39 +329,19 @@
     <div class="main-card">
       <div class="status-badge">
         <span class="status-dot"></span>
-        Major Digital Campus Overhaul • 3-Month Scheduled Development
+        Error 404 • Page Not Found
       </div>
 
-      <h1>A Brand New Digital Campus<br><span>Is Launching In 3 Months</span></h1>
+      <h1>This Page<br><span>Could Not Be Found</span></h1>
       
       <p class="lead-text">
-        Bargaon Institute of Technology is currently upgrading its official web infrastructure to deliver an ultra-fast, modern student portal, e-learning management system, and comprehensive admissions platform.
+        The link may be wrong or the page may have moved. Use the buttons below to go to the homepage, or call our admissions desk.
       </p>
-
-      <!-- Dynamic Live Countdown for 3 Months (90 Days) -->
-      <div class="countdown-grid">
-        <div class="time-box">
-          <div class="time-val" id="days">90</div>
-          <div class="time-label">Days</div>
-        </div>
-        <div class="time-box">
-          <div class="time-val" id="hours">00</div>
-          <div class="time-label">Hours</div>
-        </div>
-        <div class="time-box">
-          <div class="time-val" id="minutes">00</div>
-          <div class="time-label">Minutes</div>
-        </div>
-        <div class="time-box">
-          <div class="time-val" id="seconds">00</div>
-          <div class="time-label">Seconds</div>
-        </div>
-      </div>
 
       <!-- Essential Operational Links -->
       <div class="action-group">
-        <a href="https://debxtech.infinityfree.io/login.php" target="_blank" rel="noopener noreferrer" class="btn-gold">
-          💳 Student Fees &amp; Dues Portal ↗
+        <a href="/" class="btn-gold">
+          🏠 Go to Homepage
         </a>
         <a href="https://skill.samsodisha.gov.in/Website/diploma/Diphome.aspx" target="_blank" rel="noopener noreferrer" class="btn-outline">
           🏛️ SAMS Odisha Admissions ↗
@@ -395,45 +375,5 @@
   <footer>
     © 2026 Bargaon Institute of Technology (BIT). A Unit of Sebati Devi Foundation under Badagan Institutional Group (BIG).
   </footer>
-
-  <script>
-    // 3 Months Countdown: Set target date exactly 90 days from launch
-    // Persists target date in localStorage so the countdown continues accurately for returning visitors
-    let targetTimestamp = localStorage.getItem('bit_launch_date_3m');
-    if (!targetTimestamp) {
-      const targetDate = new Date();
-      targetDate.setDate(targetDate.getDate() + 90); // 90 days = 3 months
-      targetTimestamp = targetDate.getTime();
-      localStorage.setItem('bit_launch_date_3m', targetTimestamp);
-    } else {
-      targetTimestamp = parseInt(targetTimestamp, 10);
-    }
-
-    function updateCountdown() {
-      const now = new Date().getTime();
-      const difference = targetTimestamp - now;
-
-      if (difference <= 0) {
-        document.getElementById('days').textContent = '00';
-        document.getElementById('hours').textContent = '00';
-        document.getElementById('minutes').textContent = '00';
-        document.getElementById('seconds').textContent = '00';
-        return;
-      }
-
-      const d = Math.floor(difference / (1000 * 60 * 60 * 24));
-      const h = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
-      const m = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
-      const s = Math.floor((difference % (1000 * 60)) / 1000);
-
-      document.getElementById('days').textContent = String(d).padStart(2, '0');
-      document.getElementById('hours').textContent = String(h).padStart(2, '0');
-      document.getElementById('minutes').textContent = String(m).padStart(2, '0');
-      document.getElementById('seconds').textContent = String(s).padStart(2, '0');
-    }
-
-    setInterval(updateCountdown, 1000);
-    updateCountdown();
-  </script>
 </body>
 </html>

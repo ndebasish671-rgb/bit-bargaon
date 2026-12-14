@@ -1,40 +1,36 @@
 # Bargaon Institute of Technology (BIT) Website
 
-Official modern web portal for **Bargaon Institute of Technology (BIT)**, Bargaon, Sundargarh, Odisha.
-A Unit of Sebati Devi Foundation under Badagan Institutional Group (BIG).
-Approved by AICTE, New Delhi & Affiliated to SCTE&VT & BPUT, Govt. of Odisha.
+Official website of **Bargaon Institute of Technology (BIT)**, Bargaon, Sundargarh, Odisha.
+A unit of Sebati Devi Foundation under Badagan Institutional Group (BIG).
 
-## Project Structure
+Live at **https://bitbargaon.in**, served by GitHub Pages from the `main` branch (custom domain set in `CNAME`).
+
+## Files
+
 ```
-├── index.html             # Main responsive college portal
-├── netlify.toml           # Netlify one-click deployment configuration
-├── vercel.json            # Vercel deployment configuration
-├── assets/
-│   └── images/            # Logo, leadership, departments, campus photos
-└── DEPLOYMENT.md          # Step-by-step deployment guide
+├── index.html            Homepage
+├── about.html            About the institute and leadership
+├── academics.html        Diploma programmes and departments
+├── facilities.html       Campus facilities
+├── placement.html        Training and placement cell
+├── student-corner.html   Student notices, scholarships, SAMS
+├── committee.html        Statutory committees and disclosures
+├── contact.html          Contact details and map
+├── 404.html              "Page not found" page (shown by GitHub Pages for wrong links)
+├── coming-soon.html      Standalone coming-soon page (not linked from the site)
+├── notices.json          Notices shown in the homepage notice bar (edit by hand)
+├── sitemap.xml           Sitemap for search engines
+├── robots.txt
+├── BITLogo.png, favicon.*
+└── *.jpg                 Campus, department and leadership photos
 ```
 
-## Quick Deployment Options
+## Updating the site
 
-### 1. Netlify (Instant Drag & Drop - Free)
-- Go to [app.netlify.com/drop](https://app.netlify.com/drop)
-- Drag and drop this folder or `bitbargaon-website.zip`
-- Your site is live instantly with an SSL certificate and custom domain support!
+- **Notices:** edit `notices.json`. Each notice has a `tag`, `text`, optional `url` and `date`. The homepage reads this file when it loads.
+- **Photos:** add the image to the repository root and reference it by file name, for example `src="5.jpg"`. Use `%20` for spaces in file names.
+- **Publishing:** commit to `main`. GitHub Pages republishes the site within a minute or two.
 
-### 2. GitHub Pages (Free)
-1. Push this code to a GitHub repository:
-   ```bash
-   git init
-   git add .
-   git commit -m "Initial commit of BIT Bargaon website"
-   git branch -M main
-   git remote add origin https://github.com/YOUR_USERNAME/bitbargaon.git
-   git push -u origin main
-   ```
-2. Go to **Settings > Pages > Branch: main / root** and click Save.
+## Homepage enquiry form
 
-### 3. College Hosting (cPanel / Hostinger / GoDaddy)
-- Upload all files (or `bitbargaon-website.zip`) to your server's `public_html` directory via File Manager or FTP.
-
-### 4. Vercel
-- Import repository into [vercel.com](https://vercel.com) or run `npx vercel`.
+The admission enquiry form on the homepage opens WhatsApp with the student's name, mobile number and branch filled in, addressed to the admissions number +91-7327078543. The student presses send in WhatsApp to deliver it. To change the number, edit `handleQuickInquiry` in `index.html`.
