@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Bargaon Institute of Technology (BIT) | Premier Engineering Diploma College in Sundargarh, Odisha</title>
-  <meta name="description" content="Bargaon Institute of Technology (BIT) Sundargarh, Estd. 2026. Approved by AICTE, New Delhi & Affiliated to SCTE&VT & BPUT, Odisha. Offering Diploma in Mining, Mechanical, Electrical, Civil & AI-ML Engineering, plus MBA & BBA with 100% placement assistance.">
+  <title>Bargaon Institute of Technology (BIT), Sundargarh, Odisha</title>
+  <meta name="description" content="BIT Bargaon, Sundargarh, Odisha: AICTE approved diplomas in Mechanical, Electrical, Mining, Civil and AI-ML engineering, plus MBA &amp; BBA. Admissions 2026-27 open.">
   <meta name="keywords" content="BIT Bargaon, Bargaon Institute of Technology, Diploma Engineering Sundargarh, SCTE&VT Diploma Odisha, Mining Engineering Diploma, AICTE Approved Polytechnic Sundargarh">
   <meta name="author" content="Bargaon Institute of Technology">
   <meta name="robots" content="index, follow">
@@ -13,9 +13,10 @@
   <!-- OPEN GRAPH / FACEBOOK / WHATSAPP -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://bitbargaon.in/">
-  <meta property="og:title" content="Bargaon Institute of Technology (BIT) | Premier Engineering Institution">
-  <meta property="og:description" content="AICTE approved & SCTE&VT affiliated polytechnic college in Sundargarh, Odisha. Modern engineering labs, High-Speed Wi-Fi, and top industrial placements.">
-  <meta property="og:image" content="https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/BITLogo.png">
+  <meta property="og:title" content="Bargaon Institute of Technology (BIT), Sundargarh, Odisha">
+  <meta property="og:description" content="BIT Bargaon, Sundargarh, Odisha: AICTE approved diplomas in Mechanical, Electrical, Mining, Civil and AI-ML engineering, plus MBA &amp; BBA. Admissions 2026-27 open.">
+  <meta property="og:image" content="https://bitbargaon.in/BITLogo.png">
+  <meta name="twitter:card" content="summary">
   <meta property="og:site_name" content="Bargaon Institute of Technology (BIT)">
 
   <!-- FAVICONS -->
@@ -31,50 +32,110 @@
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "EducationalOrganization",
-    "name": "Bargaon Institute of Technology",
-    "alternateName": "BIT Bargaon",
-    "url": "https://bitbargaon.in/",
-    "logo": "https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/BITLogo.png",
-    "foundingDate": "2026",
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "At/Po: Bargaon",
-      "addressLocality": "Sundargarh",
-      "addressRegion": "Odisha",
-      "postalCode": "770016",
-      "addressCountry": "IN"
-    },
-    "telephone": ["+91-7327078543", "+91-9668464875", "+91-9040178545"],
-    "email": "bitbargaon2026@gmail.com"
-  }
-
-    // ===================================================================
-    // DYNAMIC SAMS ODISHA NOTICE SYNC (Auto-updates from notices.json)
-    // ===================================================================
-    async function initSamsNoticeSync() {
-      try {
-        const response = await fetch('notices.json?t=' + Date.now());
-        if (!response.ok) return;
-        const data = await response.json();
-        if (data && data.notices && data.notices.length > 0) {
-          const track = document.getElementById('samsNoticeTrack');
-          if (track) {
-            const htmlPieces = data.notices.map(n => {
-              return `<span class="sams-notice-item">
-                📢 <strong>${n.tag}:</strong> ${n.text}
-                ${n.url ? `<a href="${n.url}" target="_blank" rel="noopener noreferrer" style="color: #ffd700; font-weight: 700; margin-left: 4px;">View Details ↗</a>` : ''}
-              </span>`;
-            });
-            track.innerHTML = htmlPieces.join('&nbsp;&nbsp;•&nbsp;&nbsp;');
+    "@graph": [
+      {
+        "@type": "CollegeOrUniversity",
+        "@id": "https://bitbargaon.in/#org",
+        "name": "Bargaon Institute of Technology",
+        "alternateName": [
+          "BIT Bargaon",
+          "BIT Sundargarh",
+          "Bargaon Institute of Technology (BIT)"
+        ],
+        "url": "https://bitbargaon.in/",
+        "logo": "https://bitbargaon.in/BITLogo.png",
+        "image": "https://bitbargaon.in/1.jpg",
+        "foundingDate": "2026",
+        "parentOrganization": {
+          "@type": "Organization",
+          "name": "Sebati Devi Foundation (Badagan Institutional Group)"
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "At/Po: Bargaon",
+          "addressLocality": "Sundargarh",
+          "addressRegion": "Odisha",
+          "postalCode": "770016",
+          "addressCountry": "IN"
+        },
+        "telephone": "+91-7327078543",
+        "email": "bitbargaon2026@gmail.com",
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "admissions",
+            "telephone": "+91-7327078543",
+            "areaServed": "IN"
           }
+        ],
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": "Programmes",
+          "itemListElement": [
+            {
+              "@type": "Course",
+              "name": "Diploma in Mechanical Engineering",
+              "provider": {
+                "@id": "https://bitbargaon.in/#org"
+              }
+            },
+            {
+              "@type": "Course",
+              "name": "Diploma in Electrical Engineering",
+              "provider": {
+                "@id": "https://bitbargaon.in/#org"
+              }
+            },
+            {
+              "@type": "Course",
+              "name": "Diploma in Mining Engineering",
+              "provider": {
+                "@id": "https://bitbargaon.in/#org"
+              }
+            },
+            {
+              "@type": "Course",
+              "name": "Diploma in Civil Engineering",
+              "provider": {
+                "@id": "https://bitbargaon.in/#org"
+              }
+            },
+            {
+              "@type": "Course",
+              "name": "Diploma in AI & Machine Learning",
+              "provider": {
+                "@id": "https://bitbargaon.in/#org"
+              }
+            },
+            {
+              "@type": "Course",
+              "name": "Master of Business Administration (MBA)",
+              "provider": {
+                "@id": "https://bitbargaon.in/#org"
+              }
+            },
+            {
+              "@type": "Course",
+              "name": "Bachelor of Business Administration (BBA)",
+              "provider": {
+                "@id": "https://bitbargaon.in/#org"
+              }
+            }
+          ]
         }
-      } catch (err) {
-        console.log('SAMS local fallback notice active.');
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://bitbargaon.in/#website",
+        "url": "https://bitbargaon.in/",
+        "name": "Bargaon Institute of Technology (BIT)",
+        "publisher": {
+          "@id": "https://bitbargaon.in/#org"
+        },
+        "inLanguage": "en-IN"
       }
-    }
-    document.addEventListener('DOMContentLoaded', initSamsNoticeSync);
-
+    ]
+  }
   </script>
 
   <style>
@@ -1998,7 +2059,7 @@
   <section class="about-section" id="about">
     <div class="container about-grid">
       <div class="about-image-wrapper">
-        <img src="1.jpg" alt="BIT Bargaon Academic Building" class="about-main-img">
+        <img loading="lazy" src="1.jpg" alt="BIT Bargaon Academic Building" class="about-main-img">
 
       </div>
 
@@ -2094,7 +2155,7 @@
         <!-- Mechanical -->
         <div class="program-card">
           <div class="program-img-wrap">
-            <img src="Mechanical%20Engineering.jpg" alt="Mechanical Engineering">
+            <img loading="lazy" src="Mechanical%20Engineering.jpg" alt="Mechanical Engineering">
             <span class="intake-badge">120 Approved Seats</span>
           </div>
           <div class="program-body">
@@ -2116,7 +2177,7 @@
         <!-- Electrical -->
         <div class="program-card">
           <div class="program-img-wrap">
-            <img src="Electrical%20Engineering.jpg" alt="Electrical Engineering">
+            <img loading="lazy" src="Electrical%20Engineering.jpg" alt="Electrical Engineering">
             <span class="intake-badge">120 Approved Seats</span>
           </div>
           <div class="program-body">
@@ -2138,7 +2199,7 @@
         <!-- Mining -->
         <div class="program-card">
           <div class="program-img-wrap">
-            <img src="Mining%20Engineering.jpg" alt="Mining Engineering">
+            <img loading="lazy" src="Mining%20Engineering.jpg" alt="Mining Engineering">
             <span class="intake-badge">60 Approved Seats</span>
           </div>
           <div class="program-body">
@@ -2160,7 +2221,7 @@
         <!-- Civil -->
         <div class="program-card">
           <div class="program-img-wrap">
-            <img src="Civil.jpg" alt="Civil Engineering">
+            <img loading="lazy" src="Civil.jpg" alt="Civil Engineering">
             <span class="intake-badge">30 Approved Seats</span>
           </div>
           <div class="program-body">
@@ -2182,7 +2243,7 @@
         <!-- AI & ML -->
         <div class="program-card">
           <div class="program-img-wrap">
-            <img src="AIML.jpg" alt="AI and Machine Learning">
+            <img loading="lazy" src="AIML.jpg" alt="AI and Machine Learning">
             <span class="intake-badge">30 Approved Seats</span>
           </div>
           <div class="program-body">
@@ -2204,7 +2265,7 @@
         <!-- MBA -->
         <div class="program-card">
           <div class="program-img-wrap">
-            <img src="MBA.jpg" alt="MBA programme">
+            <img loading="lazy" src="MBA.jpg" alt="MBA programme">
             <span class="intake-badge">BPUT Affiliated</span>
           </div>
           <div class="program-body">
@@ -2220,7 +2281,7 @@
         <!-- BBA -->
         <div class="program-card">
           <div class="program-img-wrap">
-            <img src="BBA.jpg" alt="BBA programme">
+            <img loading="lazy" src="BBA.jpg" alt="BBA programme">
             <span class="intake-badge">BPUT Affiliated</span>
           </div>
           <div class="program-body">
@@ -2266,7 +2327,7 @@
 
       <div class="gallery-grid">
         <div class="gallery-item span-2" onclick="openLightbox('1.jpg', 'BIT Academic Building & Main Campus')">
-          <img src="1.jpg" alt="BIT Academic Building" class="gallery-thumb">
+          <img loading="lazy" src="1.jpg" alt="BIT Academic Building" class="gallery-thumb">
           <div class="gallery-overlay">
             <span class="gallery-tag">Infrastructure</span>
             <div class="gallery-caption">BIT Main Campus &amp; Academic Block</div>
@@ -2274,7 +2335,7 @@
         </div>
 
         <div class="gallery-item" onclick="openLightbox('2.jpg', 'Campus Grounds')">
-          <img src="2.jpg" alt="Trees and grounds beside the academic building" class="gallery-thumb">
+          <img loading="lazy" src="2.jpg" alt="Trees and grounds beside the academic building" class="gallery-thumb">
           <div class="gallery-overlay">
             <span class="gallery-tag">Campus Life</span>
             <div class="gallery-caption">Campus Grounds</div>
@@ -2282,7 +2343,7 @@
         </div>
 
         <div class="gallery-item" onclick="openLightbox('3.jpg', 'Front Entrance of the Institute')">
-          <img src="3.jpg" alt="Front entrance of the institute" class="gallery-thumb">
+          <img loading="lazy" src="3.jpg" alt="Front entrance of the institute" class="gallery-thumb">
           <div class="gallery-overlay">
             <span class="gallery-tag">Infrastructure</span>
             <div class="gallery-caption">Front Entrance</div>
@@ -2290,7 +2351,7 @@
         </div>
 
         <div class="gallery-item" onclick="openLightbox('4.jpg', 'Computer Laboratory')">
-          <img src="4.jpg" alt="Computer lab with rows of desktop computers" class="gallery-thumb">
+          <img loading="lazy" src="4.jpg" alt="Computer lab with rows of desktop computers" class="gallery-thumb">
           <div class="gallery-overlay">
             <span class="gallery-tag">Hands-on Labs</span>
             <div class="gallery-caption">Computer Laboratory</div>
@@ -2298,7 +2359,7 @@
         </div>
 
         <div class="gallery-item" onclick="openLightbox('5.jpg', 'Material Testing Laboratory')">
-          <img src="5.jpg" alt="Technical Workshop" class="gallery-thumb">
+          <img loading="lazy" src="5.jpg" alt="Technical Workshop" class="gallery-thumb">
           <div class="gallery-overlay">
             <span class="gallery-tag">Hands-on Labs</span>
             <div class="gallery-caption">Material Testing Laboratory</div>
@@ -2496,7 +2557,7 @@
       <div class="footer-grid">
         <div class="footer-brand">
           <h3>
-            <img src="BITLogo.png" alt="BIT Crest" style="height: 38px; width: auto; background: white; border-radius: 4px; padding: 2px;" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/BITLogo.png'">
+            <img loading="lazy" src="BITLogo.png" alt="BIT Crest" style="height: 38px; width: auto; background: white; border-radius: 4px; padding: 2px;" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/BITLogo.png'">
             BIT Bargaon
           </h3>
           <p>
