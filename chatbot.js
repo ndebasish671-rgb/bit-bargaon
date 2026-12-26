@@ -33,7 +33,7 @@
       hello: 'Namaste! I can help with courses, seats, eligibility, admission, documents, scholarships and contact details. What would you like to know?',
       fallback: 'Sorry, I don\'t have that information. Our admissions desk can answer it. Send your question on WhatsApp or call us.',
       wa: 'Ask on WhatsApp', call: 'Call ' + PHONE_SHOW, open: 'Open',
-      chips: ['Courses & seats', 'Eligibility', 'How to apply', 'Documents', 'Fees', 'Scholarships', 'Location', 'Contact']
+      chips: ['Courses & seats', 'Eligibility', 'Admission enquiry', 'Documents', 'Fees', 'Scholarships', 'Location', 'Contact']
     },
     or: {
       launcher: 'BIT କୁ ପଚାରନ୍ତୁ', title: 'BIT ଭର୍ତ୍ତି ସହାୟକ', sub: 'ସାଧାରଣତଃ ତୁରନ୍ତ ଉତ୍ତର ଦିଏ',
@@ -41,7 +41,7 @@
       hello: 'ନମସ୍କାର! ମୁଁ ପାଠ୍ୟକ୍ରମ, ଆସନ, ଯୋଗ୍ୟତା, ଭର୍ତ୍ତି, କାଗଜପତ୍ର, ବୃତ୍ତି ଓ ଯୋଗାଯୋଗ ବିଷୟରେ ସାହାଯ୍ୟ କରିପାରିବି। ଆପଣ କ’ଣ ଜାଣିବାକୁ ଚାହାଁନ୍ତି?',
       fallback: 'କ୍ଷମା କରନ୍ତୁ, ଏହି ତଥ୍ୟ ମୋ ପାଖରେ ନାହିଁ। ଆମ ଭର୍ତ୍ତି ବିଭାଗ ଉତ୍ତର ଦେଇପାରିବେ। WhatsApp ରେ ପ୍ରଶ୍ନ ପଠାନ୍ତୁ କିମ୍ବା ଫୋନ୍ କରନ୍ତୁ।',
       wa: 'WhatsApp ରେ ପଚାରନ୍ତୁ', call: 'ଫୋନ୍ କରନ୍ତୁ ' + PHONE_SHOW, open: 'ଖୋଲନ୍ତୁ',
-      chips: ['ପାଠ୍ୟକ୍ରମ ଓ ଆସନ', 'ଯୋଗ୍ୟତା', 'ଭର୍ତ୍ତି ପ୍ରକ୍ରିୟା', 'କାଗଜପତ୍ର', 'ଫି', 'ବୃତ୍ତି', 'ଠିକଣା', 'ଯୋଗାଯୋଗ']
+      chips: ['ପାଠ୍ୟକ୍ରମ ଓ ଆସନ', 'ଯୋଗ୍ୟତା', 'ଭର୍ତ୍ତି ଜିଜ୍ଞାସା', 'କାଗଜପତ୍ର', 'ଫି', 'ବୃତ୍ତି', 'ଠିକଣା', 'ଯୋଗାଯୋଗ']
     },
     hi: {
       launcher: 'BIT से पूछें', title: 'BIT प्रवेश सहायक', sub: 'आमतौर पर तुरंत जवाब देता है',
@@ -49,7 +49,7 @@
       hello: 'नमस्ते! मैं कोर्स, सीटें, योग्यता, प्रवेश, दस्तावेज़, छात्रवृत्ति और संपर्क के बारे में मदद कर सकता हूँ। आप क्या जानना चाहते हैं?',
       fallback: 'माफ़ कीजिए, यह जानकारी मेरे पास नहीं है। हमारा प्रवेश विभाग इसका जवाब दे सकता है। अपना सवाल WhatsApp पर भेजें या कॉल करें।',
       wa: 'WhatsApp पर पूछें', call: 'कॉल करें ' + PHONE_SHOW, open: 'खोलें',
-      chips: ['कोर्स और सीटें', 'योग्यता', 'आवेदन कैसे करें', 'दस्तावेज़', 'फीस', 'छात्रवृत्ति', 'पता', 'संपर्क']
+      chips: ['कोर्स और सीटें', 'योग्यता', 'प्रवेश जानकारी', 'दस्तावेज़', 'फीस', 'छात्रवृत्ति', 'पता', 'संपर्क']
     }
   };
   // Which intent each quick-reply chip opens (same order as the chips above)
@@ -143,9 +143,9 @@
       keys: ['admission', 'apply', 'application', 'how to join', 'join', 'enrol', 'enroll', 'sams', 'counsel', 'spot', 'form', 'forms', 'bharti', 'bhorti', 'dakhila', 'nam lekha', 'namlekha',
              'ଭର୍ତ୍ତି', 'ନାମଲେଖା', 'ଆବେଦନ', 'ଫର୍ମ', 'ସାମ୍ସ',
              'प्रवेश', 'एडमिशन', 'दाखिला', 'आवेदन', 'फॉर्म', 'भर्ती'],
-      en: 'Two ways to get admission for 2026-27:<br>1. <b>SAMS Odisha:</b> fill the Common Application Form online and choose Bargaon Institute of Technology (BIT) in choice filling.<br>2. <b>Spot admission:</b> call the admissions desk to reserve a seat directly.<br>SAMS helpline: 155335 / 1800-345-6770 (6 AM to 10 PM).',
-      or: '୨୦୨୬-୨୭ ଭର୍ତ୍ତି ପାଇଁ ଦୁଇଟି ଉପାୟ:<br>୧. <b>SAMS Odisha:</b> ଅନଲାଇନ୍ Common Application Form ପୂରଣ କରି choice filling ରେ Bargaon Institute of Technology (BIT) ବାଛନ୍ତୁ।<br>୨. <b>ସ୍ପଟ୍ ଭର୍ତ୍ତି:</b> ସିଧାସଳଖ ଆସନ ପାଇଁ ଭର୍ତ୍ତି ବିଭାଗକୁ ଫୋନ୍ କରନ୍ତୁ।<br>SAMS ହେଲ୍ପଲାଇନ୍: 155335 / 1800-345-6770 (ସକାଳ ୬ଟାରୁ ରାତି ୧୦ଟା)।',
-      hi: '2026-27 में प्रवेश के दो तरीके:<br>1. <b>SAMS Odisha:</b> ऑनलाइन Common Application Form भरें और choice filling में Bargaon Institute of Technology (BIT) चुनें।<br>2. <b>स्पॉट एडमिशन:</b> सीधे सीट के लिए प्रवेश विभाग को कॉल करें।<br>SAMS हेल्पलाइन: 155335 / 1800-345-6770 (सुबह 6 से रात 10 बजे)।',
+      en: 'Admissions 2026-27 are closed. Enquiries for 2027-28 are welcome.<br>1. <b>SAMS Odisha:</b> when the 2027-28 Common Application Form opens, fill it online and choose Bargaon Institute of Technology (BIT) in choice filling.<br>2. <b>Enquire now:</b> call or WhatsApp the admissions desk for 2027-28 details.<br>SAMS helpline: 155335 / 1800-345-6770 (6 AM to 10 PM).',
+      or: '୨୦୨୬-୨୭ ଭର୍ତ୍ତି ବନ୍ଦ ହୋଇଛି। ୨୦୨୭-୨୮ ପାଇଁ ଜିଜ୍ଞାସା ସ୍ୱାଗତ।<br>୧. <b>SAMS Odisha:</b> ୨୦୨୭-୨୮ Common Application Form ଖୋଲିଲେ ଅନଲାଇନ୍ ପୂରଣ କରି choice filling ରେ Bargaon Institute of Technology (BIT) ବାଛନ୍ତୁ।<br>୨. <b>ଏବେ ଜିଜ୍ଞାସା କରନ୍ତୁ:</b> ୨୦୨୭-୨୮ ବିଷୟରେ ଜାଣିବାକୁ ଭର୍ତ୍ତି ବିଭାଗକୁ ଫୋନ୍ କିମ୍ବା WhatsApp କରନ୍ତୁ।<br>SAMS ହେଲ୍ପଲାଇନ୍: 155335 / 1800-345-6770 (ସକାଳ ୬ଟାରୁ ରାତି ୧୦ଟା)।',
+      hi: '2026-27 के प्रवेश बंद हो चुके हैं। 2027-28 के लिए पूछताछ का स्वागत है।<br>1. <b>SAMS Odisha:</b> 2027-28 का Common Application Form खुलने पर ऑनलाइन भरें और choice filling में Bargaon Institute of Technology (BIT) चुनें।<br>2. <b>अभी पूछें:</b> 2027-28 की जानकारी के लिए प्रवेश विभाग को कॉल या WhatsApp करें।<br>SAMS हेल्पलाइन: 155335 / 1800-345-6770 (सुबह 6 से रात 10 बजे)।',
       link: 'sams', handoff: true
     },
     {
@@ -308,7 +308,7 @@
     return best;
   }
   function waLink(question) {
-    var msg = 'Hello BIT Bargaon, I have a question about admission 2026-27.' + (question ? '\n' + question : '');
+    var msg = 'Hello BIT Bargaon, I have a question about admission 2027-28.' + (question ? '\n' + question : '');
     return 'https://wa.me/' + PHONE + '?text=' + encodeURIComponent(msg);
   }
 
