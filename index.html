@@ -26,7 +26,7 @@
   <!-- GOOGLE TYPOGRAPHY (Ivy League & Modern Sans) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700;800;900&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
   <!-- SCHEMA.ORG STRUCTURED DATA -->
   <script type="application/ld+json">
@@ -1872,42 +1872,51 @@
       .about-main-img { height: 320px; }
     }
   </style>
+  <link rel="stylesheet" href="/university.css">
 </head>
-<body>
+<body class="u-home">
 
-  <!-- 1. TOP STATUTORY & HELPLINE BAR -->
-  <div class="top-statutory-bar">
-    <div class="container top-bar-inner">
-      <div class="statutory-badges">
-        <span class="statutory-item">
-          🏛️ Approved by <span class="gold-tag">AICTE, New Delhi</span>
-        </span>
-        <span class="statutory-item">
-          📜 Affiliated to <span class="gold-tag">SCTE&amp;VT &amp; BPUT, Odisha</span>
-        </span>
-        <span class="statutory-item">
-          📍 Estd. <span class="gold-tag">2026</span> • Sundargarh
-        </span>
-      </div>
-      <div class="top-contact-links">
-        <a href="tel:+917327078543" class="top-phone-link">📞 +91-7327078543</a>
-        <a href="mailto:bitbargaon2026@gmail.com" class="top-email-link">✉️ bitbargaon2026@gmail.com</a>
-      </div>
+<!-- UTILITY BAR -->
+<div class="u-topbar">
+  <div class="u-topbar-inner">
+    <div class="u-topbar-group">
+      <a href="tel:+917327078543">Helpline: +91-7327078543</a>
+      <a href="mailto:bitbargaon2026@gmail.com">bitbargaon2026@gmail.com</a>
+    </div>
+    <div class="u-topbar-group u-statutory">
+      <a href="docs/mandatory-disclosure.pdf" target="_blank" rel="noopener noreferrer" class="u-hl">Mandatory Disclosure</a>
+      <a href="committee.html#anti-ragging">Anti-Ragging</a>
+      <a href="committee.html#rti">RTI Cell</a>
+      <a href="committee.html#complaint">Grievance</a>
     </div>
   </div>
+</div>
 
-  <!-- 2. REGAL ACADEMIC HEADER & NAVIGATION -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="/" class="brand-link">
-        <img src="BITLogo.png" alt="BIT Bargaon Crest" class="header-crest" onerror="this.onerror=null;this.src='https://raw.githubusercontent.com/ndebasish671-rgb/bit-bargaon/main/BITLogo.png'">
-        <div class="brand-text-col">
-          <span class="brand-title">Bargaon Institute of Technology</span>
-          <span class="brand-subtitle">Badagan Institutional Group (BIG) • Estd. 2026</span>
-        </div>
+<div class="u-header-wrap">
+  <!-- MASTHEAD -->
+  <header class="site-header u-masthead">
+    <div class="u-masthead-inner">
+      <a href="/" class="u-brand">
+        <img src="BITLogo.png" alt="BIT Bargaon crest">
+        <span class="u-brand-text">
+          <span class="u-brand-name">Bargaon Institute of Technology</span>
+          <span class="u-brand-line">At/Po: Bargaon, Dist: Sundargarh, Odisha — 770016</span>
+          <span class="u-brand-affil">Approved by AICTE, New Delhi · Affiliated to SCTE&amp;VT &amp; BPUT, Odisha</span>
+        </span>
       </a>
+      <div class="u-stats" aria-label="Key figures">
+        <div class="u-stat"><b>360</b><span>Diploma seats</span></div>
+        <div class="u-stat"><b>5</b><span>Engineering branches</span></div>
+      </div>
+      <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Toggle Navigation">
+        ☰ Menu
+      </button>
+    </div>
+  </header>
 
-      <!-- Desktop Navigation -->
+  <!-- MAIN NAVIGATION BAR -->
+  <div class="u-navbar">
+    <div class="u-navbar-inner">
       <nav class="desktop-nav">
         <a href="/" class="nav-item active">Home</a>
         <a href="about.html" class="nav-item">About Us</a>
@@ -1919,13 +1928,9 @@
         <a href="contact.html" class="nav-item">Contact</a>
         <button onclick="openAdmissionModal()" class="btn btn-gold nav-btn-apply">Enquire</button>
       </nav>
-
-      <!-- Mobile Hamburger Button -->
-      <button class="mobile-menu-toggle" onclick="toggleMobileMenu()" aria-label="Toggle Navigation">
-        ☰ Menu
-      </button>
     </div>
-  </header>
+  </div>
+</div>
 
   <!-- 3. LIVE ANNOUNCEMENTS TICKER BAR (SYNCED WITH SAMS ODISHA DIPLOMA PORTAL) -->
   <div class="announcements-ticker-bar" id="samsTickerBar">
@@ -2056,6 +2061,119 @@
       </div>
     </div>
   </section>
+
+  <!-- NOTICE BOARD, PRINCIPAL'S MESSAGE & QUICK LINKS -->
+  <section class="u-board" aria-label="Notices and quick links">
+    <div class="u-board-inner">
+
+      <div class="u-panel u-panel-notices">
+        <div class="u-tabs" role="tablist" aria-label="Notice board">
+          <button type="button" class="u-tab" role="tab" id="uTabNotices" aria-controls="uListNotices" aria-selected="true">Notices</button>
+          <button type="button" class="u-tab" role="tab" id="uTabAcademic" aria-controls="uListAcademic" aria-selected="false" tabindex="-1">Academic</button>
+          <button type="button" class="u-tab" role="tab" id="uTabCommittees" aria-controls="uListCommittees" aria-selected="false" tabindex="-1">Committees</button>
+        </div>
+        <ul class="u-list" id="uListNotices" role="tabpanel" aria-labelledby="uTabNotices">
+          <li><div class="u-date"><b>22</b><span>Oct</span></div><div><span class="u-tag">SAMS Admission</span><a href="https://skill.samsodisha.gov.in/Website/diploma/Diphome.aspx" target="_blank" rel="noopener noreferrer">SAMS Odisha Diploma (Polytechnic) e-Admission 2026-27 closed; enquiries for 2027-28 welcome. When the 2027-28 Common Application Form (CAF) opens, choose Bargaon Institute of Technology (BIT) for 1st Year &amp; Lateral Entry.</a></div></li>
+          <li><div class="u-date"><b>22</b><span>Oct</span></div><div><span class="u-tag">Sanjog Helpline</span><a href="https://skill.samsodisha.gov.in/Website/diploma/Diphome.aspx" target="_blank" rel="noopener noreferrer">SAMS Odisha Toll-Free Sanjog Helpline: 155335 / 1800-345-6770 (6 AM - 10 PM) | BIT Direct Helpline: +91-7327078543.</a></div></li>
+          <li><div class="u-date"><b>22</b><span>Oct</span></div><div><span class="u-tag">DTE&amp;T Notice</span><a href="https://skill.samsodisha.gov.in/Website/diploma/Diphome.aspx" target="_blank" rel="noopener noreferrer">DTE&amp;T Odisha Notice (2026-27 cycle, now closed): Spot verification &amp; admission reporting for approved diploma seats across Govt. &amp; Private Polytechnics. BIT enquiries for 2027-28 welcome.</a></div></li>
+          <li><div class="u-date"><b>22</b><span>Oct</span></div><div><span class="u-tag">Affiliation</span><a href="about.html#approvals">BIT Bargaon is approved by AICTE, New Delhi &amp; Affiliated to SCTE&amp;VT, Govt. of Odisha for Mining, Mechanical, Electrical, Civil &amp; AIML Engineering.</a></div></li>
+        </ul>
+        <ul class="u-list" id="uListAcademic" role="tabpanel" aria-labelledby="uTabAcademic" hidden>
+          <li><div class="u-date"><b>PDF</b></div><div><span class="u-tag">Academic</span><a href="docs/academic-calendar-odd-sem-2026-27.pdf" target="_blank" rel="noopener noreferrer">Odd Semester 2026-27 Academic Calendar</a></div></li>
+          <li><div class="u-date"><b>PDF</b></div><div><span class="u-tag">Academic</span><a href="docs/timetable.pdf" target="_blank" rel="noopener noreferrer">Class Timetable</a></div></li>
+          <li><div class="u-date"><b>PDF</b></div><div><span class="u-tag">SCTE&amp;VT</span><a href="docs/scte-vt-1st-year-syllabus.pdf" target="_blank" rel="noopener noreferrer">SCTE&amp;VT 1st Year Syllabus</a></div></li>
+        </ul>
+        <ul class="u-list" id="uListCommittees" role="tabpanel" aria-labelledby="uTabCommittees" hidden>
+          <li><div class="u-date"><b>PDF</b></div><div><span class="u-tag">Committee</span><a href="docs/anti-ragging-committee-order.pdf" target="_blank" rel="noopener noreferrer">Anti-Ragging Committee Order</a></div></li>
+          <li><div class="u-date"><b>PDF</b></div><div><span class="u-tag">Committee</span><a href="docs/internal-complaint-committee-order.pdf" target="_blank" rel="noopener noreferrer">Internal Complaint Committee Order</a></div></li>
+          <li><div class="u-date"><b>PDF</b></div><div><span class="u-tag">Committee</span><a href="docs/student-grievance-committee-order.pdf" target="_blank" rel="noopener noreferrer">Student Grievance Committee Order</a></div></li>
+          <li><div class="u-date"><b>PDF</b></div><div><span class="u-tag">Committee</span><a href="docs/sc-st-obc-committee-order.pdf" target="_blank" rel="noopener noreferrer">SC/ST/OBC Committee Order</a></div></li>
+          <li><div class="u-date"><b>PDF</b></div><div><span class="u-tag">Committee</span><a href="docs/women-cell-order.pdf" target="_blank" rel="noopener noreferrer">Women Cell Order</a></div></li>
+        </ul>
+        <div class="u-more"><a href="student-corner.html">View all →</a></div>
+      </div>
+
+      <div class="u-panel u-panel-msg">
+        <h2 class="u-panel-head">Principal's Message</h2>
+        <div class="u-msg">
+          <div class="u-msg-person">
+            <img loading="lazy" src="Principal.jpg" alt="Principal Mr. Akash Sahu">
+            <div>
+              <div class="u-msg-name">Mr. Akash Sahu</div>
+              <div class="u-msg-role">Principal (Diploma)</div>
+            </div>
+          </div>
+          <p>"At BIT Sundargarh, we are dedicated to nurturing the next generation of engineers and innovators. Our mission is to provide a robust academic framework, modern laboratories, and intensive soft-skills training suited to the global environment."</p>
+          <a href="about.html#chairman" class="u-read">Read more →</a>
+        </div>
+      </div>
+
+      <div class="u-panel u-panel-links">
+        <h2 class="u-panel-head u-gold">Quick Links</h2>
+        <ul class="u-links">
+          <li><a href="docs/academic-calendar-odd-sem-2026-27.pdf" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#c59b27" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>Academic Calendar 2026-27</a></li>
+          <li><a href="docs/timetable.pdf" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#c59b27" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>Class Timetable</a></li>
+          <li><a href="docs/scte-vt-1st-year-syllabus.pdf" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#c59b27" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>SCTE&amp;VT Syllabus</a></li>
+          <li><a href="docs/mandatory-disclosure.pdf" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#c59b27" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>Mandatory Disclosure</a></li>
+          <li><a href="docs/governing-body.pdf" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#c59b27" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>Governing Body</a></li>
+          <li><a href="committee.html#anti-ragging"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#c59b27" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>Anti-Ragging Committee</a></li>
+          <li><a href="https://skill.samsodisha.gov.in/Website/diploma/Diphome.aspx" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#c59b27" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>SAMS Odisha Portal ↗</a></li>
+          <li><a href="https://scholarship.odisha.gov.in/website/scholarship-details" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#c59b27" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"></path></svg>State Scholarship Portal ↗</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+  <script>
+    (function () {
+      var tabs = Array.prototype.slice.call(document.querySelectorAll('.u-tab'));
+      function select(tab) {
+        tabs.forEach(function (t) {
+          var on = t === tab;
+          t.setAttribute('aria-selected', on ? 'true' : 'false');
+          t.tabIndex = on ? 0 : -1;
+          var panel = document.getElementById(t.getAttribute('aria-controls'));
+          if (panel) panel.hidden = !on;
+        });
+      }
+      tabs.forEach(function (t, i) {
+        t.addEventListener('click', function () { select(t); });
+        t.addEventListener('keydown', function (e) {
+          if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') return;
+          var next = tabs[(i + (e.key === 'ArrowRight' ? 1 : tabs.length - 1)) % tabs.length];
+          select(next); next.focus(); e.preventDefault();
+        });
+      });
+
+      // Keep the Notices tab in step with notices.json (the markup above is the fallback).
+      var MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+      fetch('notices.json?t=' + Date.now()).then(function (r) { return r.ok ? r.json() : null; }).then(function (data) {
+        if (!data || !Array.isArray(data.notices) || !data.notices.length) return;
+        var list = document.getElementById('uListNotices');
+        if (!list) return;
+        var items = data.notices.map(function (n) {
+          var li = document.createElement('li');
+          var box = document.createElement('div'); box.className = 'u-date';
+          var d = /^(\d{4})-(\d{2})-(\d{2})$/.exec(n.date || '');
+          var b = document.createElement('b'); b.textContent = d ? String(Number(d[3])) : '•';
+          box.appendChild(b);
+          if (d) { var sp = document.createElement('span'); sp.textContent = MONTHS[Number(d[2]) - 1] || ''; box.appendChild(sp); }
+          var body = document.createElement('div');
+          var tag = document.createElement('span'); tag.className = 'u-tag'; tag.textContent = n.tag || 'Notice';
+          var a = document.createElement('a'); a.textContent = n.text || '';
+          var url = String(n.url || '');
+          if (/^https:\/\//.test(url)) { a.href = url; a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+          else if (/^[a-z0-9-]+\.html(#[\w-]+)?$/i.test(url)) { a.href = url; }
+          else { a.href = 'student-corner.html'; }
+          body.appendChild(tag); body.appendChild(a);
+          li.appendChild(box); li.appendChild(body);
+          return li;
+        });
+        list.innerHTML = '';
+        items.forEach(function (li) { list.appendChild(li); });
+      }).catch(function () {});
+    })();
+  </script>
 
   <!-- 5. ABOUT THE INSTITUTION & TRUST (BIG GROUP) -->
   <section class="about-section" id="about">

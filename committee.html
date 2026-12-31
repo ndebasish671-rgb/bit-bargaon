@@ -23,7 +23,7 @@
   
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   
   <style>
 
@@ -904,38 +904,48 @@
   <script type="application/ld+json">
   {"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://bitbargaon.in/"}, {"@type": "ListItem", "position": 2, "name": "Committees", "item": "https://bitbargaon.in/committee.html"}]}
   </script>
+  <link rel="stylesheet" href="/university.css">
 </head>
-<body>
+<body class="u-inner">
 
-<!-- TOP BAR -->
-<div class="top-bar">
-  <div class="container top-bar-content">
-    <div class="top-bar-left">
-      <span class="gov-badge">Govt. Approved</span>
-      <span>AICTE New Delhi Approved • Affiliated to SCTE&amp;VT &amp; BPUT Odisha</span>
+<!-- UTILITY BAR -->
+<div class="u-topbar">
+  <div class="u-topbar-inner">
+    <div class="u-topbar-group">
+      <a href="tel:+917327078543">Helpline: +91-7327078543</a>
+      <a href="mailto:bitbargaon2026@gmail.com">bitbargaon2026@gmail.com</a>
     </div>
-    <div class="top-bar-right">
-      <a href="tel:+917327078543" class="top-contact-link">
-        <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
-        Helpline: +91-7327078543 / 9668464875
-      </a>
+    <div class="u-topbar-group u-statutory">
+      <a href="docs/mandatory-disclosure.pdf" target="_blank" rel="noopener noreferrer" class="u-hl">Mandatory Disclosure</a>
+      <a href="committee.html#anti-ragging">Anti-Ragging</a>
+      <a href="committee.html#rti">RTI Cell</a>
+      <a href="committee.html#complaint">Grievance</a>
     </div>
   </div>
 </div>
 
-<!-- MAIN HEADER -->
-<header class="main-header" id="mainHeader">
-  <div class="container header-content">
-    <a href="/" class="brand-link">
-      <img src="BITLogo.png" alt="BIT Bargaon Logo" class="brand-logo" onerror="this.style.display='none'">
-      <div class="brand-text">
-        <span class="brand-title">BARGAON INSTITUTE OF TECHNOLOGY</span>
-        <span class="brand-subtitle">An Institution Under BIG | Approved by AICTE • Affiliated to SCTE&amp;VT &amp; BPUT</span>
-      </div>
-    </a>
+<div class="u-header-wrap">
+  <!-- MASTHEAD -->
+  <header class="main-header u-masthead" id="mainHeader">
+    <div class="u-masthead-inner">
+      <a href="/" class="u-brand">
+        <img src="BITLogo.png" alt="BIT Bargaon crest">
+        <span class="u-brand-text">
+          <span class="u-brand-name">Bargaon Institute of Technology</span>
+          <span class="u-brand-line">At/Po: Bargaon, Dist: Sundargarh, Odisha — 770016</span>
+          <span class="u-brand-affil">Approved by AICTE, New Delhi · Affiliated to SCTE&amp;VT &amp; BPUT, Odisha</span>
+        </span>
+      </a>
+      <button class="mobile-toggle-btn" id="mobileToggleBtn" aria-label="Open Navigation Menu" onclick="openDrawer()">
+      <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
+    </button>
+    </div>
+  </header>
 
-    <!-- Desktop Navigation -->
-    <nav class="desktop-nav">
+  <!-- MAIN NAVIGATION BAR -->
+  <div class="u-navbar">
+    <div class="u-navbar-inner">
+      <nav class="desktop-nav">
       <ul class="desktop-menu">
         <li><a href="/" class="nav-item">Home</a></li>
         <li class="has-dropdown">
@@ -981,13 +991,9 @@
         </li>
       </ul>
     </nav>
-
-    <!-- Mobile Hamburger Toggle -->
-    <button class="mobile-toggle-btn" id="mobileToggleBtn" aria-label="Open Navigation Menu" onclick="openDrawer()">
-      <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>
-    </button>
+    </div>
   </div>
-</header>
+</div>
 
 <!-- SLIDE-OUT PRO DRAWER NAVIGATION (EXACTLY MATCHING USER SCREENSHOT) -->
 <div class="pro-drawer-overlay" id="drawerOverlay" onclick="closeDrawer()"></div>
