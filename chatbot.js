@@ -15,7 +15,7 @@
   var LINKS = {
     sams: 'https://skill.samsodisha.gov.in/Website/diploma/Diphome.aspx',
     scholarship: 'https://scholarship.odisha.gov.in/website/scholarship-details',
-    portal: 'https://unawake-cage-composure.ngrok-free.dev/',
+    portal: 'https://bit-bargaon-portal.web.app/',
     maps: 'https://www.google.com/maps/search/?api=1&query=Bargaon+Institute+of+Technology+Sundargarh',
     academics: 'academics.html',
     facilities: 'facilities.html',
