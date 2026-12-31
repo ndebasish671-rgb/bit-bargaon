@@ -15,7 +15,6 @@
   var LINKS = {
     sams: 'https://skill.samsodisha.gov.in/Website/diploma/Diphome.aspx',
     scholarship: 'https://scholarship.odisha.gov.in/website/scholarship-details',
-    portal: 'https://bit-portal.tail2b15a0.ts.net/',
     maps: 'https://www.google.com/maps/search/?api=1&query=Bargaon+Institute+of+Technology+Sundargarh',
     academics: 'academics.html',
     facilities: 'facilities.html',
@@ -234,10 +233,10 @@
     {
       id: 'portal',
       keys: ['portal', 'login', 'attendance', 'result', 'marks', 'student portal', 'ପୋର୍ଟାଲ', 'ଉପସ୍ଥାନ', 'ଫଳାଫଳ', 'पोर्टल', 'हाजिरी', 'उपस्थिति', 'रिजल्ट', 'परिणाम'],
-      en: 'Enrolled students can check attendance, marks, semester records and notices on the Student Information Portal. Minimum attendance required: 75%.',
-      or: 'ନାମଲେଖା ଛାତ୍ରଛାତ୍ରୀ Student Information Portal ରେ ଉପସ୍ଥାନ, ମାର୍କ, ସେମିଷ୍ଟାର ରେକର୍ଡ ଓ ବିଜ୍ଞପ୍ତି ଦେଖିପାରିବେ। ସର୍ବନିମ୍ନ ୭୫% ଉପସ୍ଥାନ ଆବଶ୍ୟକ।',
-      hi: 'नामांकित छात्र Student Information Portal पर हाजिरी, अंक, सेमेस्टर रिकॉर्ड और सूचनाएँ देख सकते हैं। न्यूनतम 75% हाजिरी ज़रूरी है।',
-      link: 'portal'
+      en: 'For attendance, marks, fees or records, please contact the college office. The online portal is only for college staff. Minimum attendance required: 75%.',
+      or: 'ଉପସ୍ଥାନ, ମାର୍କ, ଫି ବା ରେକର୍ଡ ପାଇଁ ଦୟାକରି କଲେଜ ଅଫିସ ସହ ଯୋଗାଯୋଗ କରନ୍ତୁ। ଅନଲାଇନ୍ ପୋର୍ଟାଲ କେବଳ କଲେଜ କର୍ମଚାରୀଙ୍କ ପାଇଁ। ସର୍ବନିମ୍ନ ୭୫% ଉପସ୍ଥାନ ଆବଶ୍ୟକ।',
+      hi: 'हाजिरी, अंक, फीस या रिकॉर्ड के लिए कृपया कॉलेज कार्यालय से संपर्क करें। ऑनलाइन पोर्टल केवल कॉलेज स्टाफ के लिए है। न्यूनतम 75% हाजिरी ज़रूरी है।',
+      link: 'contact'
     },
     {
       id: 'committee',
@@ -272,7 +271,6 @@
     maps: { en: 'Directions on Google Maps', or: 'Google Maps ରେ ରାସ୍ତା', hi: 'Google Maps पर रास्ता' },
     facilities: { en: 'Facilities page', or: 'ସୁବିଧା ପୃଷ୍ଠା', hi: 'सुविधाएँ पेज' },
     placement: { en: 'Placement page', or: 'ପ୍ଲେସମେଣ୍ଟ ପୃଷ୍ଠା', hi: 'प्लेसमेंट पेज' },
-    portal: { en: 'Student portal', or: 'ଷ୍ଟୁଡେଣ୍ଟ ପୋର୍ଟାଲ', hi: 'स्टूडेंट पोर्टल' },
     committee: { en: 'Committees page', or: 'Committees ପୃଷ୍ଠା', hi: 'Committees पेज' },
     about: { en: 'About the institute', or: 'ଅନୁଷ୍ଠାନ ବିଷୟରେ', hi: 'संस्थान के बारे में' }
   };
