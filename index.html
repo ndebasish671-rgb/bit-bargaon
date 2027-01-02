@@ -2,6 +2,8 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Bargaon Institute of Technology (BIT), Bargaon, Sundargarh</title>
   <meta name="description" content="BIT Bargaon, Sundargarh, Odisha: AICTE approved diplomas in Mechanical, Electrical, Mining, Civil &amp; AI-ML, plus MBA &amp; BBA. 2027-28 enquiries welcome.">
@@ -2822,14 +2824,37 @@
         if (data && data.notices && data.notices.length > 0) {
           const track = document.getElementById('samsNoticeTrack');
           if (track) {
-            const htmlPieces = data.notices.map(n => {
-              return `<span class="sams-notice-item">
-                📢 <strong>${n.tag}:</strong> ${n.text}
-                ${n.url ? `<a href="${n.url}" target="_blank" rel="noopener noreferrer" style="color: #ffd700; font-weight: 700; margin-left: 4px;">View Details ↗</a>` : ''}
-              </span>`;
-            });
-            const content = htmlPieces.join('&nbsp;&nbsp;•&nbsp;&nbsp;');
-            track.innerHTML = `<div class="ticker-track-animate">${content}&nbsp;&nbsp;•&nbsp;&nbsp;${content}</div>`;
+            // Built with textContent (not HTML) so text in notices.json can never run as code.
+            const buildItem = n => {
+              const item = document.createElement('span');
+              item.className = 'sams-notice-item';
+              item.appendChild(document.createTextNode('📢 '));
+              const tag = document.createElement('strong');
+              tag.textContent = String(n.tag || 'Notice') + ':';
+              item.appendChild(tag);
+              item.appendChild(document.createTextNode(' ' + String(n.text || '') + ' '));
+              const url = String(n.url || '');
+              if (/^https:\/\//.test(url) || /^[a-z0-9-]+\.html(#[\w-]+)?$/i.test(url)) {
+                const a = document.createElement('a');
+                a.href = url;
+                if (/^https:\/\//.test(url)) { a.target = '_blank'; a.rel = 'noopener noreferrer'; }
+                a.style.cssText = 'color: #ffd700; font-weight: 700; margin-left: 4px;';
+                a.textContent = 'View Details ↗';
+                item.appendChild(a);
+              }
+              return item;
+            };
+            const sep = () => document.createTextNode('\u00a0\u00a0•\u00a0\u00a0');
+            const wrap = document.createElement('div');
+            wrap.className = 'ticker-track-animate';
+            for (let round = 0; round < 2; round++) {
+              data.notices.forEach((n, i) => {
+                if (round > 0 || i > 0) wrap.appendChild(sep());
+                wrap.appendChild(buildItem(n));
+              });
+            }
+            track.textContent = '';
+            track.appendChild(wrap);
           }
         }
       } catch (err) {
